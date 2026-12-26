@@ -16,7 +16,7 @@
 
 进而，将涵盖人类与人工智能的认知资源总量设定为文明发展的评价变量，并以数理方式定义能量与热力学约束下认知资源扩展的上限。
 
-关键词：核聚变，磁单极子，质子衰变，物质转化，戴森群，全脑仿真，认知资源，朗道尔极限，卡尔达肖夫尺度
+**关键词：** 核聚变，磁单极子，质子衰变，物质转化，戴森群，全脑仿真，认知资源，朗道尔极限，卡尔达肖夫尺度
 
 ## 1. 引言
 
@@ -48,6 +48,8 @@
 
 卡尔达肖夫（Kardashev, 1964）按可用能量的规模对文明的技术发展水平进行了分类。
 
+**表 1.** 文明类型与代表功率。资料：Kardashev（1964），数值采用后来的惯例。
+
 | 文明类型 | 能量利用范围 | 代表性功率规模 |
 |---|---|---|
 | I 型 | 行星规模 | $10^{16}$ W |
@@ -64,13 +66,15 @@ $$E = mc^2$$
 
 ### 2.3 磁单极子与质子衰变
 
-磁单极子是带有独立磁荷的假设性粒子。狄拉克（Dirac, 1931）从理论上提出，磁单极子的存在可与电荷的量子化相联系。此后，鲁巴科夫与卡兰研究了在某些大统一理论中磁单极子催化违反重子数反应的可能性（鲁巴科夫–卡兰效应）。
+磁单极子是带有独立磁荷的假设性粒子。狄拉克（Dirac, 1931）从理论上提出，磁单极子的存在可与电荷的量子化相联系。此后，鲁巴科夫（Rubakov, 1981）与卡兰（Callan, 1982）研究了在某些大统一理论中磁单极子催化违反重子数反应的可能性（鲁巴科夫–卡兰效应）。
 
 若该效应确实存在且能够在工程上加以控制，则可以考察将普通物质用作高密度能源的可能性。然而目前，磁单极子的存在、稳定捕获与控制、催化反应的实用效率均未确立。因此，将其视为商用发电技术并不恰当；本研究仅将其作为条件性技术情景加以分析。
 
 ## 3. 未来文明的多层能源供应体系
 
 ### 3.1 能源的层级分化
+
+**表 2.** 能源的三个层级。资料：作者整理。
 
 | 层级 | 发电技术 | 主要用途 | 供应特性 |
 |---|---|---|---|
@@ -92,6 +96,8 @@ D-T 核聚变的理论单位燃料质量能量释放量约为 $3.4\times10^{14}$
 
 假设效率为 50% 时的物质消耗量：
 
+**表 3.** 效率 50% 时的每日物质消耗量。资料：作者计算。
+
 | 发电输出 | 每日物质消耗量 |
 |---|---|
 | 1 GW | 约 1.92 g |
@@ -103,7 +109,9 @@ D-T 核聚变的理论单位燃料质量能量释放量约为 $3.4\times10^{14}$
 
 ### 3.4 第3层：恒星能量收集
 
-太阳光度 $L_\odot = 3.828\times10^{26}$ W。戴森群的有效输出 $P_s = \eta_s f_s L_\odot$（$f_s$：收集比例，$\eta_s$：转换效率）。
+太阳光度 $L_\odot = 3.828\times10^{26}$ W。戴森群（Dyson, 1960）的有效输出 $P_s = \eta_s f_s L_\odot$（$f_s$：收集比例，$\eta_s$：转换效率）。
+
+**表 4.** 不同恒星光度收集比例的功率。资料：作者计算。
 
 | 恒星光度收集比例 | 收集功率 | 应用 30% 转换效率 |
 |---|---|---|
@@ -118,7 +126,7 @@ D-T 核聚变的理论单位燃料质量能量释放量约为 $3.4\times10^{14}$
 
 作用于完全反射光的理想帆上的力：$F = 2P/c$（$P$：入射到帆上的光功率）。
 
-若将恒星能量收集设施与定向光源设施结合，宇宙飞船无需自身携带大量推进剂，也能构成由外部供应能量的交通体系（光压推进交通网、光帆高速公路）。它可用于行星间物流、小行星资源运输、计算设施建设及恒星系外围工业化。但长距离光束的衍射、光学装置的规模、帆的热稳定性、减速设施及航路管理等问题必须得到解决。
+若将恒星能量收集设施与定向光源设施结合，宇宙飞船无需自身携带大量推进剂，也能构成由外部供应能量的交通体系（光压推进交通网、光帆高速公路）。它可用于行星间物流、小行星资源运输、计算设施建设及恒星系外围工业化（光压推进的设计研究见 Lubin, 2016）。但长距离光束的衍射、光学装置的规模、帆的热稳定性、减速设施及航路管理等问题必须得到解决。
 
 ## 5. 认知资源的定义与分类
 
@@ -127,6 +135,8 @@ D-T 核聚变的理论单位燃料质量能量释放量约为 $3.4\times10^{14}$
 认知资源是文明在一定时间内能够维持和利用的感知、记忆、推理、学习、创造及决策能力的总量。它与单纯的人口数并不相同，可随单个认知主体的处理能力与活动速度而变化。
 
 ### 5.2 认知主体的分类
+
+**表 5.** 认知主体的类型与供养资源。资料：作者整理。
 
 | 类型 | 存在形态 | 主要供养资源 |
 |---|---|---|
@@ -137,7 +147,7 @@ D-T 核聚变的理论单位燃料质量能量释放量约为 $3.4\times10^{14}$
 | 分布式精神体 | 多个计算节点 | 电力、通信网、同步资源 |
 | 人工智能 | 人工计算系统 | 电力、计算装置、数据 |
 
-本研究并不证明全脑仿真人类的实现可能性及主观意识的连续性。上述分类是为构建条件性未来情景而设。
+本研究并不证明全脑仿真（Sandberg & Bostrom, 2008）人类的实现可能性及主观意识的连续性。上述分类是为构建条件性未来情景而设。
 
 ### 5.3 认知资源总量的数理定义
 
@@ -157,6 +167,8 @@ $$N_d \le \frac{\alpha P_{\mathrm{total}}}{p_d}$$
 
 假设将总发电量的 10% 分配给数字精神体的维持。
 
+**表 6.** 以 10% 发电量可供养的数字精神体数量（个）。资料：作者计算。
+
 | 文明发电量 | 每个体 100W | 每个体 1kW | 每个体 10kW |
 |---|---|---|---|
 | $10^{13}$ W | $10^{10}$ | $10^{9}$ | $10^{8}$ |
@@ -171,11 +183,13 @@ $$N_d \le \frac{\alpha P_{\mathrm{total}}}{p_d}$$
 
 ### 7.1 朗道尔极限
 
-$E_{\min} = k_B T \ln 2$。在 300K 时约为 $2.87\times10^{-21}$ J，以 1W 可执行的比特擦除次数的理想上限约为 $3.48\times10^{20}$ 次/s。但比特擦除次数与实际计算机的指令吞吐量或人类的思考次数并不相同。
+$E_{\min} = k_B T \ln 2$（Landauer, 1961）。在 300K 时约为 $2.87\times10^{-21}$ J，以 1W 可执行的比特擦除次数的理想上限约为 $3.48\times10^{20}$ 次/s。但比特擦除次数与实际计算机的指令吞吐量或人类的思考次数并不相同。计算速度与信息存储量另有各自的物理上限（Bekenstein, 1981；Lloyd, 2000）。
 
 ### 7.2 废热排放的极限
 
 $P_{\mathrm{heat}} = \epsilon \sigma A T^4$。假设发射率为 1、温度为 300K，单位面积约为 459 W/m²。
+
+**表 7.** 不同废热量所需的辐射面积（300 K，发射率 1）。资料：作者计算。
 
 | 废热产生量 | 所需有效辐射面积 |
 |---|---|
@@ -196,6 +210,8 @@ $Q_{\max}$：最大废热处理能力，$h_d$：每个体的废热，$M_h$：计
 
 年代划分不是对技术发展的预测，而是用于比较分析的假想情景。
 
+**表 8.** 假想的发展情景。资料：作者整理。
+
 | 时期 | 假设的主要技术 | 文明结构 |
 |---|---|---|
 | 21~23世纪 | 核聚变实用化、太空太阳能 | 以行星为中心的文明 |
@@ -210,6 +226,8 @@ $Q_{\max}$：最大废热处理能力，$h_d$：每个体的废热，$M_h$：计
 ## 9. 基于认知资源的文明发展尺度
 
 认知资源指数（Cognitive Resource Index, CRI）：$CRI = \log_{10}(C_{\mathrm{total}}/C_0)$（$C_0$：一名基准人类的认知活动量）。
+
+**表 9.** 认知资源指数与换算认知资源。资料：作者计算。
 
 | CRI | 换算为基准人类的认知资源 |
 |---|---|
@@ -243,6 +261,10 @@ $r$：认知资源净增长率，$K(t)$：随技术与基础设施发展而变�
 
 若数字精神体被承认为具有意识与道德地位的存在，电力及计算资源的分配便可能与生存权直接相连。认知资源总量的最大化并不自动保障单个认知主体的福祉或权利。
 
+### 10.5 研究的局限
+
+第一，磁单极子催化与全脑仿真均为尚未证实的假设，凡包含它们的结果只在条件成立时有效。第二，转换效率、电力分配与单个主体的功率是作者设定的输入值，并非实测值。第三，认知资源指数把不同能力合并为一个数值，其有效性尚未检验。第四，时期划分并非预测，计算中也未计入成本与建设时间。
+
 ## 11. 结论
 
 本研究提出了核聚变、假设性物质转化及恒星能量收集技术并存的未来文明的多层能源供应模型。核聚变可能在分布式能源供应方面、物质转化可能在高密度能量需求方面、恒星能量收集可能在超大规模太空基础设施方面具有比较优势。本研究以数理方式定义了能量供应量与认知资源之间的关系，并分析了涵盖全脑仿真人类及人工智能的文明供养极限。
@@ -251,15 +273,19 @@ $r$：认知资源净增长率，$K(t)$：随技术与基础设施发展而变�
 
 今后的研究需要反映恒星系资源分布、发电设施建设成本、计算装置性能提升、废热处理结构及认知主体构成比例的动态模拟。
 
+## AI 使用说明
+
+2026 年 12 月 26 日修订时，使用 Claude（Anthropic）将参考文献与 Crossref 记录核对，并补充了文内引用与表题以及局限部分。
+
 ## 参考文献
 
-- Dirac, P. A. M. (1931). Quantised singularities in the electromagnetic field. *Proceedings of the Royal Society A*, 133, 60–72.
-- Dyson, F. J. (1960). Search for artificial stellar sources of infrared radiation. *Science*, 131, 1667–1668.
-- Landauer, R. (1961). Irreversibility and heat generation in the computing process. *IBM Journal of Research and Development*, 5, 183–191.
+- Bekenstein, J. D. (1981). Universal upper bound on the entropy-to-energy ratio for bounded systems. *Physical Review D*, 23(2), 287–298. https://doi.org/10.1103/PhysRevD.23.287
+- Callan, C. G. (1982). Dyon-fermion dynamics. *Physical Review D*, 26, 2058. https://doi.org/10.1103/PhysRevD.26.2058
+- Dirac, P. A. M. (1931). Quantised singularities in the electromagnetic field. *Proceedings of the Royal Society A*, 133, 60–72. https://doi.org/10.1098/rspa.1931.0130
+- Dyson, F. J. (1960). Search for artificial stellar sources of infrared radiation. *Science*, 131, 1667–1668. https://doi.org/10.1126/science.131.3414.1667
 - Kardashev, N. S. (1964). Transmission of information by extraterrestrial civilizations. *Soviet Astronomy*, 8, 217–221.
-- Rubakov, V. A. (1981). Superheavy magnetic monopoles and proton decay. *JETP Letters*, 33, 644–646.
-- Callan, C. G. (1982). Dyon-fermion dynamics. *Physical Review D*, 26, 2058.
-- Bekenstein, J. D. (1981). Universal upper bound on the entropy-to-energy ratio for bounded systems. *Physical Review D*, 23, 287–298.
-- Lloyd, S. (2000). Ultimate physical limits to computation. *Nature*, 406, 1047–1054.
-- Sandberg, A., & Bostrom, N. (2008). Whole Brain Emulation: A Roadmap. Future of Humanity Institute, University of Oxford.
+- Landauer, R. (1961). Irreversibility and heat generation in the computing process. *IBM Journal of Research and Development*, 5, 183–191. https://doi.org/10.1147/rd.53.0183
+- Lloyd, S. (2000). Ultimate physical limits to computation. *Nature*, 406, 1047–1054. https://doi.org/10.1038/35023282
 - Lubin, P. (2016). A roadmap to interstellar flight. *Journal of the British Interplanetary Society*, 69, 40–72.
+- Rubakov, V. A. (1981). Superheavy magnetic monopoles and proton decay. *JETP Letters*, 33, 644–646.
+- Sandberg, A., & Bostrom, N. (2008). *Whole Brain Emulation: A Roadmap*. Future of Humanity Institute, University of Oxford.

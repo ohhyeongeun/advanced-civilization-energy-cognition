@@ -16,7 +16,7 @@ Accordingly, this study proposes a hierarchical energy supply model composed of 
 
 Furthermore, it sets the total amount of cognitive resources encompassing humans and artificial intelligences as an evaluative variable for civilizational development, and mathematically defines the upper bound on cognitive resource expansion under energy and thermodynamic constraints.
 
-Keywords: fusion, magnetic monopole, proton decay, matter conversion, Dyson swarm, whole-brain emulation, cognitive resources, Landauer limit, Kardashev scale
+**Keywords:** fusion, magnetic monopole, proton decay, matter conversion, Dyson swarm, whole-brain emulation, cognitive resources, Landauer limit, Kardashev scale
 
 ## 1. Introduction
 
@@ -48,6 +48,8 @@ The discovery and control of magnetic monopoles, proton-decay catalysis technolo
 
 Kardashev (1964) classified the level of a civilization's technological development according to the scale of energy available to it.
 
+**Table 1.** Civilization types and representative power. Source: Kardashev (1964), with conventional later values.
+
 | Civilization type | Scope of energy use | Representative power scale |
 |---|---|---|
 | Type I | Planetary scale | $10^{16}$ W |
@@ -64,13 +66,15 @@ The rest-mass energy of 1 kg of matter is about $E = 8.99\times10^{16}\ \mathrm{
 
 ### 2.3 Magnetic monopoles and proton decay
 
-A magnetic monopole is a hypothetical particle carrying an isolated magnetic charge. Dirac (1931) theoretically suggested that the existence of magnetic monopoles could be connected to the quantization of electric charge. Later, Rubakov and Callan studied how, in some grand unified theories, magnetic monopoles could catalyze baryon-number-violating reactions (the Rubakov–Callan effect).
+A magnetic monopole is a hypothetical particle carrying an isolated magnetic charge. Dirac (1931) theoretically suggested that the existence of magnetic monopoles could be connected to the quantization of electric charge. Later, Rubakov (1981) and Callan (1982) studied how, in some grand unified theories, magnetic monopoles could catalyze baryon-number-violating reactions (the Rubakov–Callan effect).
 
 If this effect actually exists and can be engineered and controlled, the possibility of using ordinary matter as a high-density energy source could be examined. However, at present, the existence of magnetic monopoles, their stable capture and control, and the practical efficiency of catalytic reactions have not been established. It is therefore not valid to regard this as a commercial power generation technology, and in this study it is analyzed only as a conditional technology scenario.
 
 ## 3. The hierarchical energy supply system of a future civilization
 
 ### 3.1 Hierarchical differentiation of energy sources
+
+**Table 2.** Three layers of energy sources. Source: author.
 
 | Tier | Power generation technology | Main applications | Supply characteristics |
 |---|---|---|---|
@@ -92,6 +96,8 @@ Output of a hypothetical matter converter: $P_m = \eta_m \dot{m} c^2$ ($\eta_m$:
 
 Matter consumption assuming 50% efficiency:
 
+**Table 3.** Daily matter consumption at 50% efficiency. Source: author's calculation.
+
 | Power output | Daily matter consumption |
 |---|---|
 | 1 GW | about 1.92 g |
@@ -103,7 +109,9 @@ In an actual reaction, energy may leak away in particles that are difficult to r
 
 ### 3.4 Tier 3: Stellar energy harvesting
 
-Solar luminosity $L_\odot = 3.828\times10^{26}$ W. Effective output of a Dyson swarm $P_s = \eta_s f_s L_\odot$ ($f_s$: harvesting fraction, $\eta_s$: conversion efficiency).
+Solar luminosity $L_\odot = 3.828\times10^{26}$ W. Effective output of a Dyson swarm (Dyson, 1960) $P_s = \eta_s f_s L_\odot$ ($f_s$: harvesting fraction, $\eta_s$: conversion efficiency).
+
+**Table 4.** Power by share of stellar luminosity collected. Source: author's calculation.
 
 | Fraction of stellar luminosity harvested | Harvested power | With 30% conversion efficiency applied |
 |---|---|---|
@@ -118,7 +126,7 @@ Stellar energy harvesting does not require the continuous consumption of a separ
 
 Force acting on an ideal sail that perfectly reflects light: $F = 2P/c$ ($P$: optical power incident on the sail).
 
-Combining stellar energy harvesting facilities with directed light-source facilities makes it possible to construct a transport system (a radiation-pressure propulsion transport network, or lightsail highway) in which spacecraft receive energy externally without carrying large amounts of propellant themselves. It could be used for interplanetary logistics, asteroid resource transport, computing facility construction, and industrialization of the outer stellar system. However, problems of long-distance beam diffraction, the scale of optical devices, the thermal stability of sails, deceleration facilities, and route management must be solved.
+Combining stellar energy harvesting facilities with directed light-source facilities makes it possible to construct a transport system (a radiation-pressure propulsion transport network, or lightsail highway) in which spacecraft receive energy externally without carrying large amounts of propellant themselves. It could be used for interplanetary logistics, asteroid resource transport, computing facility construction, and industrialization of the outer stellar system (for a design study of light-driven propulsion, see Lubin, 2016). However, problems of long-distance beam diffraction, the scale of optical devices, the thermal stability of sails, deceleration facilities, and route management must be solved.
 
 ## 5. Definition and classification of cognitive resources
 
@@ -127,6 +135,8 @@ Combining stellar energy harvesting facilities with directed light-source facili
 Cognitive resources are the total amount of perception, memory, reasoning, learning, creation, and decision-making capacity that a civilization can maintain and utilize over a given period of time. They are not identical to a simple headcount, and may vary depending on each cognitive agent's processing capacity and activity speed.
 
 ### 5.2 Classification of cognitive agents
+
+**Table 5.** Types of cognitive agents and the resources they need. Source: author.
 
 | Type | Form of existence | Main support resources |
 |---|---|---|
@@ -137,7 +147,7 @@ Cognitive resources are the total amount of perception, memory, reasoning, learn
 | Distributed mind | Multiple computing nodes | Electric power, communication network, synchronization resources |
 | Artificial intelligence | Artificial computing system | Electric power, computing devices, data |
 
-This study does not prove the feasibility of whole-brain emulated humans or the continuity of subjective consciousness. The classification above is for constructing a conditional future scenario.
+This study does not prove the feasibility of whole-brain emulated humans (Sandberg & Bostrom, 2008) or the continuity of subjective consciousness. The classification above is for constructing a conditional future scenario.
 
 ### 5.3 Mathematical definition of total cognitive resources
 
@@ -157,6 +167,8 @@ $$N_d \le \frac{\alpha P_{\mathrm{total}}}{p_d}$$
 
 Assume that 10% of total power generation is allocated to maintaining digital minds.
 
+**Table 6.** Digital minds supportable with 10% of output (number of minds). Source: author's calculation.
+
 | Civilization power generation | 100W per individual | 1kW per individual | 10kW per individual |
 |---|---|---|---|
 | $10^{13}$ W | $10^{10}$ | $10^{9}$ | $10^{8}$ |
@@ -171,11 +183,13 @@ The figures of 100W/1kW/10kW per individual are not measured values but assumpti
 
 ### 7.1 The Landauer limit
 
-$E_{\min} = k_B T \ln 2$. At 300K this is about $2.87\times10^{-21}$ J, and the ideal upper bound on the number of bit erasures performable with 1W is about $3.48\times10^{20}$ per second. However, the number of bit erasures is not identical to the instruction throughput of an actual computer or the number of human thoughts.
+$E_{\min} = k_B T \ln 2$ (Landauer, 1961). At 300K this is about $2.87\times10^{-21}$ J, and the ideal upper bound on the number of bit erasures performable with 1W is about $3.48\times10^{20}$ per second. However, the number of bit erasures is not identical to the instruction throughput of an actual computer or the number of human thoughts. Separate physical limits apply to computing speed and stored information (Bekenstein, 1981; Lloyd, 2000).
 
 ### 7.2 Limits on waste-heat radiation
 
 $P_{\mathrm{heat}} = \epsilon \sigma A T^4$. Assuming emissivity 1 and 300K, this is about 459 W/m² per unit area.
+
+**Table 7.** Radiating area needed by waste heat (300 K, emissivity 1). Source: author's calculation.
 
 | Waste heat generated | Required effective radiating area |
 |---|---|
@@ -196,6 +210,8 @@ $Q_{\max}$: maximum waste-heat disposal capacity, $h_d$: waste heat per individu
 
 The period divisions are not predictions of technological development but hypothetical scenarios for comparative analysis.
 
+**Table 8.** Hypothetical development scenario. Source: author.
+
 | Period | Assumed key technologies | Civilization structure |
 |---|---|---|
 | 21st–23rd centuries | Practical fusion, space solar power | Planet-centered civilization |
@@ -210,6 +226,8 @@ A scenario in which magnetic-monopole catalysis technology is transferred from a
 ## 9. A cognitive-resource-based scale of civilizational development
 
 Cognitive Resource Index (CRI): $CRI = \log_{10}(C_{\mathrm{total}}/C_0)$ ($C_0$: the amount of cognitive activity of one reference human).
+
+**Table 9.** Cognitive resource index and equivalent resources. Source: author's calculation.
 
 | CRI | Cognitive resources in reference-human equivalents |
 |---|---|
@@ -243,6 +261,10 @@ The finiteness of the speed of light limits the centralized operation of an inte
 
 If digital minds are recognized as beings with consciousness and moral status, the allocation of electric power and computing resources may be directly connected to the right to life. Maximizing total cognitive resources does not automatically guarantee the welfare or rights of individual cognitive agents.
 
+### 10.5 Limitations
+
+First, monopole catalysis and whole-brain emulation are unproven assumptions, so any result that includes them holds only conditionally. Second, conversion efficiencies, power shares and power per mind are inputs chosen by the author and not measurements. Third, the cognitive resource index merges different abilities into one number, and its validity has not been tested. Fourth, the periods are not predictions, and costs and construction times are left out.
+
 ## 11. Conclusion
 
 This study has proposed a hierarchical energy supply model for a future civilization in which fusion, hypothetical matter conversion, and stellar energy harvesting technologies coexist. Fusion may have a comparative advantage for distributed energy supply, matter conversion for high-density energy demand, and stellar energy harvesting for ultra-large-scale space infrastructure. It has mathematically defined the relationship between energy supply and cognitive resources, and analyzed the support limits of a civilization that includes whole-brain emulated humans and artificial intelligences.
@@ -251,15 +273,19 @@ The analysis shows that expansion of energy supply alone does not guarantee unli
 
 Future research will require dynamic simulations reflecting the distribution of stellar-system resources, power facility construction costs, improvements in computing device performance, waste-heat disposal structures, and the composition ratios of cognitive agents.
 
+## AI-Assistance Disclosure
+
+In the revision of 26 December 2026, Claude (Anthropic) was used to check the bibliography against Crossref and to add in-text citations and table captions and the limitations section.
+
 ## References
 
-- Dirac, P. A. M. (1931). Quantised singularities in the electromagnetic field. *Proceedings of the Royal Society A*, 133, 60–72.
-- Dyson, F. J. (1960). Search for artificial stellar sources of infrared radiation. *Science*, 131, 1667–1668.
-- Landauer, R. (1961). Irreversibility and heat generation in the computing process. *IBM Journal of Research and Development*, 5, 183–191.
+- Bekenstein, J. D. (1981). Universal upper bound on the entropy-to-energy ratio for bounded systems. *Physical Review D*, 23(2), 287–298. https://doi.org/10.1103/PhysRevD.23.287
+- Callan, C. G. (1982). Dyon-fermion dynamics. *Physical Review D*, 26, 2058. https://doi.org/10.1103/PhysRevD.26.2058
+- Dirac, P. A. M. (1931). Quantised singularities in the electromagnetic field. *Proceedings of the Royal Society A*, 133, 60–72. https://doi.org/10.1098/rspa.1931.0130
+- Dyson, F. J. (1960). Search for artificial stellar sources of infrared radiation. *Science*, 131, 1667–1668. https://doi.org/10.1126/science.131.3414.1667
 - Kardashev, N. S. (1964). Transmission of information by extraterrestrial civilizations. *Soviet Astronomy*, 8, 217–221.
-- Rubakov, V. A. (1981). Superheavy magnetic monopoles and proton decay. *JETP Letters*, 33, 644–646.
-- Callan, C. G. (1982). Dyon-fermion dynamics. *Physical Review D*, 26, 2058.
-- Bekenstein, J. D. (1981). Universal upper bound on the entropy-to-energy ratio for bounded systems. *Physical Review D*, 23, 287–298.
-- Lloyd, S. (2000). Ultimate physical limits to computation. *Nature*, 406, 1047–1054.
-- Sandberg, A., & Bostrom, N. (2008). Whole Brain Emulation: A Roadmap. Future of Humanity Institute, University of Oxford.
+- Landauer, R. (1961). Irreversibility and heat generation in the computing process. *IBM Journal of Research and Development*, 5, 183–191. https://doi.org/10.1147/rd.53.0183
+- Lloyd, S. (2000). Ultimate physical limits to computation. *Nature*, 406, 1047–1054. https://doi.org/10.1038/35023282
 - Lubin, P. (2016). A roadmap to interstellar flight. *Journal of the British Interplanetary Society*, 69, 40–72.
+- Rubakov, V. A. (1981). Superheavy magnetic monopoles and proton decay. *JETP Letters*, 33, 644–646.
+- Sandberg, A., & Bostrom, N. (2008). *Whole Brain Emulation: A Roadmap*. Future of Humanity Institute, University of Oxford.

@@ -29,6 +29,7 @@
 \usepackage{array}
 \usepackage{longtable}
 \usepackage{tabularx}
+\usepackage{graphicx}
 \usepackage{xcolor}
 \usepackage{enumitem}
 \usepackage{caption}
@@ -64,11 +65,11 @@
 
 기존의 문명 발전 모형은 에너지 소비량의 증가를 중심으로 문명의 발전 수준을 평가하는 경향이 있다. 그러나 미래 문명의 실질적인 발전은 단순한 에너지 확보량뿐만 아니라 에너지원의 공간적 분포, 변환 효율, 물질 소비량, 폐열 처리 능력 및 정보처리 효율에 의해 결정될 가능성이 높다.
 
-이에 본 연구는 소규모 분산형 핵융합 발전, 고밀도 물질변환 발전, 항성계 규모의 태양광 발전으로 구성된 다층적 에너지 공급 모형을 제안한다. 특히 루바코프--칼란 효과에 기반한 가설적 물질변환 기술의 도입 가능성을 검토하고, 항성계 규모의 에너지 수집 구조 및 광압 추진 교통망과의 상호보완적 관계를 분석한다.
+이에 본 연구는 소규모 분산형 핵융합 발전, 고밀도 물질변환 발전, 항성계 규모의 태양광 발전으로 구성된 다층적 에너지 공급 모형을 제안한다. 특히 루바코프–칼란 효과에 기반한 가설적 물질변환 기술의 도입 가능성을 검토하고, 항성계 규모의 에너지 수집 구조 및 광압 추진 교통망과의 상호보완적 관계를 분석한다.
 
 나아가 인간과 인공지능을 포괄하는 인지 자원 총량을 문명 발전의 평가 변수로 설정하고, 에너지 및 열역학적 제약에 따른 인지 자원 확장의 상한을 수리적으로 정의한다.
 
-주제어: 핵융합, 자기홀극, 양성자 붕괴, 물질변환, 다이슨 스웜, 전뇌화, 인지 자원, 란다우어 한계, 카르다쇼프 척도
+\textbf{주제어:} 핵융합, 자기홀극, 양성자 붕괴, 물질변환, 다이슨 스웜, 전뇌화, 인지 자원, 란다우어 한계, 카르다쇼프 척도
 
 \section*{1. 서론}
 
@@ -103,8 +104,10 @@
 카르다쇼프(Kardashev, 1964)는 문명의 기술 발전 수준을 이용 가능한 에너지 규모에 따라 분류하였다.
 
 \begin{center}
+\begin{minipage}{\textwidth}\centering
+{\small \textbf{표 1.} 문명 유형과 대표 전력 규모. 자료: Kardashev(1964)의 분류를 후대의 관례값으로 정리.}\\[3pt]
 \small
-\begin{tabularx}{\textwidth}{L L L}
+\begin{tabular}{lll}
 \toprule
 \textbf{문명 유형} & \textbf{에너지 활용 범위} & \textbf{대표적인 전력 규모} \\
 \midrule
@@ -112,7 +115,8 @@
 제Ⅱ유형 & 항성 규모 & $10^{26}$ W \\
 제Ⅲ유형 & 은하 규모 & $10^{36}$ W \\
 \bottomrule
-\end{tabularx}
+\end{tabular}
+\end{minipage}
 \end{center}
 
 위 수치는 후대에 일반화된 대표적인 규모이며, 카르다쇼프의 최초 분류에서 제시된 수치와는 차이가 있다. 기존 척도는 문명의 물리적 활동 규모를 비교하는 데 유용하지만, 에너지가 얼마나 효율적으로 활용되는지는 직접적으로 반영하지 못한다. 동일한 전력을 소비하는 두 문명이라도 연산 효율, 인구 구성, 에너지 분배 구조에 따라 서로 다른 수준의 지적 활동을 수행할 수 있다. 따라서 본 연구에서는 카르다쇼프 척도를 보완하는 인지 자원 기반 평가 모형을 제안한다.
@@ -127,7 +131,7 @@ E = mc^2
 
 \subsection*{2.3 자기홀극과 양성자 붕괴}
 
-자기홀극은 독립적인 자기 전하를 가진 가설적 입자이다. 디랙(Dirac, 1931)은 자기홀극의 존재가 전하의 양자화와 연결될 수 있음을 이론적으로 제시하였다. 이후 루바코프와 칼란은 일부 대통일 이론에서 자기홀극이 중입자 수를 위반하는 반응을 촉매할 수 있음을 연구하였다(루바코프--칼란 효과).
+자기홀극은 독립적인 자기 전하를 가진 가설적 입자이다. 디랙(Dirac, 1931)은 자기홀극의 존재가 전하의 양자화와 연결될 수 있음을 이론적으로 제시하였다. 이후 루바코프(Rubakov, 1981)와 칼란(Callan, 1982)은 일부 대통일 이론에서 자기홀극이 중입자 수를 위반하는 반응을 촉매할 수 있음을 연구하였다(루바코프–칼란 효과).
 
 해당 효과가 실제로 존재하고 공학적으로 제어될 수 있다면, 일반 물질을 고밀도 에너지원으로 활용할 가능성을 검토할 수 있다. 그러나 현재 자기홀극의 존재, 안정적인 포획 및 제어, 촉매 반응의 실용적 효율은 확립되지 않았다. 따라서 이를 상용 발전 기술로 간주하는 것은 타당하지 않으며, 본 연구에서는 조건부 기술 시나리오로만 분석한다.
 
@@ -136,8 +140,10 @@ E = mc^2
 \subsection*{3.1 에너지원의 계층적 분화}
 
 \begin{center}
+\begin{minipage}{\textwidth}\centering
+{\small \textbf{표 2.} 에너지원의 세 계층. 자료: 필자 작성.}\\[3pt]
 \small
-\begin{tabularx}{\textwidth}{L L L L}
+\begin{tabular}{llll}
 \toprule
 \textbf{계층} & \textbf{발전 기술} & \textbf{주요 활용처} & \textbf{공급 특성} \\
 \midrule
@@ -145,7 +151,8 @@ E = mc^2
 제2계층 & 물질변환 발전 & 대도시, 초대형 연산시설 & 고밀도 집중형 \\
 제3계층 & 항성 에너지 수집 & 항성계 교통망, 우주 산업 & 광역 분산형 \\
 \bottomrule
-\end{tabularx}
+\end{tabular}
+\end{minipage}
 \end{center}
 
 이러한 분화는 기술의 우열만으로 결정되는 것이 아니라 연료 공급망, 설치 비용, 유지보수, 공간적 제약 및 에너지 수요의 특성에 의해 결정된다.
@@ -165,8 +172,10 @@ D-T 핵융합의 이론적 연료 질량당 에너지 방출량은 약 $3.4\time
 효율 50\% 가정 시 물질 소비량:
 
 \begin{center}
+\begin{minipage}{\textwidth}\centering
+{\small \textbf{표 3.} 효율 50\% 가정의 일일 물질 소비량. 자료: 필자 계산.}\\[3pt]
 \small
-\begin{tabularx}{\textwidth}{L L}
+\begin{tabular}{ll}
 \toprule
 \textbf{발전 출력} & \textbf{일일 물질 소비량} \\
 \midrule
@@ -175,18 +184,21 @@ D-T 핵융합의 이론적 연료 질량당 에너지 방출량은 약 $3.4\time
 1 PW & 약 1.92 t \\
 1 EW & 약 1,920 t \\
 \bottomrule
-\end{tabularx}
+\end{tabular}
+\end{minipage}
 \end{center}
 
 실제 반응에서는 중성미자 등 회수가 어려운 입자로 에너지가 유출될 수 있으며, 고에너지 방사선의 회수와 차폐 또한 중대한 공학적 문제로 작용한다.
 
 \subsection*{3.4 제3계층: 항성 에너지 수집}
 
-태양 광도 $L_\odot = 3.828\times10^{26}$ W. 다이슨 스웜의 유효 출력 $P_s = \eta_s f_s L_\odot$ ($f_s$: 수집 비율, $\eta_s$: 변환 효율).
+태양 광도 $L_\odot = 3.828\times10^{26}$ W. 다이슨 스웜(Dyson, 1960)의 유효 출력 $P_s = \eta_s f_s L_\odot$ ($f_s$: 수집 비율, $\eta_s$: 변환 효율).
 
 \begin{center}
+\begin{minipage}{\textwidth}\centering
+{\small \textbf{표 4.} 항성 광도 수집 비율별 전력. 자료: 필자 계산.}\\[3pt]
 \small
-\begin{tabularx}{\textwidth}{L L L}
+\begin{tabularx}{\textwidth}{LLL}
 \toprule
 \textbf{항성 광도 수집 비율} & \textbf{수집 전력} & \textbf{변환 효율 30\% 적용} \\
 \midrule
@@ -196,6 +208,7 @@ D-T 핵융합의 이론적 연료 질량당 에너지 방출량은 약 $3.4\time
 10\% & $3.83\times10^{25}$ W & $1.15\times10^{25}$ W \\
 \bottomrule
 \end{tabularx}
+\end{minipage}
 \end{center}
 
 항성 에너지 수집은 별도의 물질 연료를 지속적으로 소비할 필요가 없으므로, 초대규모 우주 산업과 장거리 교통망은 물질변환 발전보다 항성 에너지 수집에 의존하는 것이 유리할 수 있다.
@@ -204,7 +217,7 @@ D-T 핵융합의 이론적 연료 질량당 에너지 방출량은 약 $3.4\time
 
 빛을 완전히 반사하는 이상적인 돛에 작용하는 힘: $F = 2P/c$ ($P$: 돛에 입사하는 광출력).
 
-항성 에너지 수집 시설과 지향성 광원 시설을 결합하면 우주선이 자체적으로 대량의 추진제를 운반하지 않고도 외부 에너지를 공급받는 교통 체계(광압 추진 교통망, 라이트세일 고속도로)를 구성할 수 있다. 행성 간 물류, 소행성 자원 운송, 연산시설 건설 및 항성계 외곽 산업화에 활용될 수 있다. 다만 장거리 빔의 회절, 광학 장치의 규모, 돛의 열적 안정성, 감속 시설 및 항로 관리 문제가 해결되어야 한다.
+항성 에너지 수집 시설과 지향성 광원 시설을 결합하면 우주선이 자체적으로 대량의 추진제를 운반하지 않고도 외부 에너지를 공급받는 교통 체계(광압 추진 교통망, 라이트세일 고속도로)를 구성할 수 있다. 행성 간 물류, 소행성 자원 운송, 연산시설 건설 및 항성계 외곽 산업화에 활용될 수 있다(광압 추진의 설계 검토는 Lubin, 2016). 다만 장거리 빔의 회절, 광학 장치의 규모, 돛의 열적 안정성, 감속 시설 및 항로 관리 문제가 해결되어야 한다.
 
 \section*{5. 인지 자원의 정의와 분류}
 
@@ -215,8 +228,10 @@ D-T 핵융합의 이론적 연료 질량당 에너지 방출량은 약 $3.4\time
 \subsection*{5.2 인지 주체의 분류}
 
 \begin{center}
+\begin{minipage}{\textwidth}\centering
+{\small \textbf{표 5.} 인지 주체의 유형과 부양 자원. 자료: 필자 작성.}\\[3pt]
 \small
-\begin{tabularx}{\textwidth}{L L L}
+\begin{tabular}{lll}
 \toprule
 \textbf{유형} & \textbf{존재 형태} & \textbf{주요 부양 자원} \\
 \midrule
@@ -227,10 +242,11 @@ D-T 핵융합의 이론적 연료 질량당 에너지 방출량은 약 $3.4\time
 분산형 정신체 & 복수의 연산 노드 & 전력, 통신망, 동기화 자원 \\
 인공지능 & 인공 연산 시스템 & 전력, 연산 장치, 데이터 \\
 \bottomrule
-\end{tabularx}
+\end{tabular}
+\end{minipage}
 \end{center}
 
-전뇌화 인간의 구현 가능성 및 주관적 의식의 연속성은 본 연구에서 증명하지 않는다. 해당 분류는 조건부 미래 시나리오를 구성하기 위한 것이다.
+전뇌화(Sandberg \& Bostrom, 2008) 인간의 구현 가능성 및 주관적 의식의 연속성은 본 연구에서 증명하지 않는다. 해당 분류는 조건부 미래 시나리오를 구성하기 위한 것이다.
 
 \subsection*{5.3 인지 자원 총량의 수리적 정의}
 
@@ -255,8 +271,10 @@ N_d \le \frac{\alpha P_{\mathrm{total}}}{p_d}
 전체 발전량의 10\%를 디지털 정신체 유지에 할당한다고 가정한다.
 
 \begin{center}
+\begin{minipage}{\textwidth}\centering
+{\small \textbf{표 6.} 발전량의 10\%를 배분할 때 부양 가능한 디지털 정신체 수(개체). 자료: 필자 계산.}\\[3pt]
 \small
-\begin{tabularx}{\textwidth}{L L L L}
+\begin{tabular}{llll}
 \toprule
 \textbf{문명 발전량} & \textbf{개체당 100W} & \textbf{개체당 1kW} & \textbf{개체당 10kW} \\
 \midrule
@@ -266,7 +284,8 @@ $10^{20}$ W & $10^{17}$ & $10^{16}$ & $10^{15}$ \\
 $10^{24}$ W & $10^{21}$ & $10^{20}$ & $10^{19}$ \\
 $10^{26}$ W & $10^{23}$ & $10^{22}$ & $10^{21}$ \\
 \bottomrule
-\end{tabularx}
+\end{tabular}
+\end{minipage}
 \end{center}
 
 개체당 100W/1kW/10kW는 실측값이 아니라 민감도 분석을 위한 가정이며, 연산 장치 공급·폐열 처리·통신망·유지보수 비용을 고려하지 않은 에너지 기준 상한이다.
@@ -275,24 +294,27 @@ $10^{26}$ W & $10^{23}$ & $10^{22}$ & $10^{21}$ \\
 
 \subsection*{7.1 란다우어 한계}
 
-$E_{\min} = k_B T \ln 2$. 300K에서 약 $2.87\times10^{-21}$ J이며, 1W로 수행할 수 있는 비트 소거 횟수의 이상적인 상한은 약 $3.48\times10^{20}$회/s이다. 다만 비트 소거 횟수는 실제 컴퓨터의 명령 처리량이나 인간의 사고 횟수와 동일하지 않다.
+$E_{\min} = k_B T \ln 2$ (Landauer, 1961). 300K에서 약 $2.87\times10^{-21}$ J이며, 1W로 수행할 수 있는 비트 소거 횟수의 이상적인 상한은 약 $3.48\times10^{20}$회/s이다. 다만 비트 소거 횟수는 실제 컴퓨터의 명령 처리량이나 인간의 사고 횟수와 동일하지 않다. 연산 속도와 저장 정보량에는 이와 별도의 물리적 상한이 있다(Bekenstein, 1981; Lloyd, 2000).
 
 \subsection*{7.2 폐열 방출의 한계}
 
-$P_{\mathrm{heat}} = \epsilon \sigma A T^4$. 방사율 1, 300K 가정 시 단위 면적당 약 459 W/m\textsuperscript{2}.
+$P_{\mathrm{heat}} = \epsilon \sigma A T^4$. 방사율 1, 300K 가정 시 단위 면적당 약 459 W/m².
 
 \begin{center}
+\begin{minipage}{\textwidth}\centering
+{\small \textbf{표 7.} 폐열 발생량별 필요 방사 면적(300 K, 방사율 1). 자료: 필자 계산.}\\[3pt]
 \small
-\begin{tabularx}{\textwidth}{L L}
+\begin{tabular}{ll}
 \toprule
 \textbf{폐열 발생량} & \textbf{필요한 유효 방사 면적} \\
 \midrule
-1 GW & 약 2.18 km\textsuperscript{2} \\
-1 TW & 약 2,177 km\textsuperscript{2} \\
-1 PW & 약 218만 km\textsuperscript{2} \\
-1 EW & 약 21.8억 km\textsuperscript{2} \\
+1 GW & 약 2.18 km² \\
+1 TW & 약 2,177 km² \\
+1 PW & 약 218만 km² \\
+1 EW & 약 21.8억 km² \\
 \bottomrule
-\end{tabularx}
+\end{tabular}
+\end{minipage}
 \end{center}
 
 고밀도 발전시설과 고밀도 연산시설이 반드시 동일한 공간에 집중되어야 하는 것은 아니다.
@@ -310,8 +332,10 @@ $Q_{\max}$: 최대 폐열 처리 능력, $h_d$: 개체당 폐열, $M_h$: 연산 
 연대 구분은 기술 발전의 예측이 아니라 비교 분석을 위한 가상 시나리오이다.
 
 \begin{center}
+\begin{minipage}{\textwidth}\centering
+{\small \textbf{표 8.} 가상 발전 시나리오. 자료: 필자 작성.}\\[3pt]
 \small
-\begin{tabularx}{\textwidth}{L L L}
+\begin{tabularx}{\textwidth}{LLL}
 \toprule
 \textbf{시기} & \textbf{가정된 주요 기술} & \textbf{문명 구조} \\
 \midrule
@@ -323,6 +347,7 @@ $Q_{\max}$: 최대 폐열 처리 능력, $h_d$: 개체당 폐열, $M_h$: 연산 
 장기 미래 & 다항성계 기반시설 & 분산형 항성 간 문명 \\
 \bottomrule
 \end{tabularx}
+\end{minipage}
 \end{center}
 
 자기홀극 촉매 기술이 외부 고도 문명으로부터 이전되는 시나리오는 외생적 충격으로 모형화할 수 있으며, 이는 외계 문명의 존재 또는 실제 기술 이전 가능성에 대한 경험적 주장이 아니다.
@@ -332,8 +357,10 @@ $Q_{\max}$: 최대 폐열 처리 능력, $h_d$: 개체당 폐열, $M_h$: 연산 
 인지 자원 지수(Cognitive Resource Index, CRI): $CRI = \log_{10}(C_{\mathrm{total}}/C_0)$ ($C_0$: 기준 인간 한 명의 인지 활동량).
 
 \begin{center}
+\begin{minipage}{\textwidth}\centering
+{\small \textbf{표 9.} 인지 자원 지수와 환산 인지 자원. 자료: 필자 계산.}\\[3pt]
 \small
-\begin{tabularx}{\textwidth}{L L}
+\begin{tabular}{ll}
 \toprule
 \textbf{CRI} & \textbf{기준 인간 환산 인지 자원} \\
 \midrule
@@ -345,7 +372,8 @@ $Q_{\max}$: 최대 폐열 처리 능력, $h_d$: 개체당 폐열, $M_h$: 연산 
 21 & 10해 명 \\
 24 & 1자 명 \\
 \bottomrule
-\end{tabularx}
+\end{tabular}
+\end{minipage}
 \end{center}
 
 인지 자원 활용 효율: $\eta_C = C_{\mathrm{total}}/P_{\mathrm{total}}$. 다만 지능의 다양성, 의식의 존재 여부, 창조성 및 사회적 협력의 효과를 단일 수치로 표현하는 데에는 근본적인 한계가 존재한다.
@@ -372,6 +400,10 @@ $r$: 인지 자원 순증가율, $K(t)$: 기술·기반시설 발전에 따라 �
 
 디지털 정신체가 의식과 도덕적 지위를 가진 존재로 인정되는 경우 전력 및 연산 자원의 배분은 생존권과 직접적으로 연결될 수 있다. 인지 자원 총량의 극대화가 개별 인지 주체의 복지나 권리를 자동으로 보장하는 것은 아니다.
 
+\subsection*{10.5 연구의 한계}
+
+첫째, 자기홀극 촉매와 전뇌화는 실현 여부가 확인되지 않은 가정이므로, 이를 포함한 결과는 조건부로만 성립한다. 둘째, 변환 효율, 전력 배분, 개체당 전력은 실측값이 아니라 필자가 정한 입력값이다. 셋째, 인지 자원 지수는 서로 다른 능력을 하나의 수로 합친 조작적 지표이며 타당성을 검증하지 않았다. 넷째, 시기 구분은 예측이 아니며, 비용과 건설 기간은 계산에 넣지 않았다.
+
 \section*{11. 결론}
 
 본 연구는 핵융합, 가설적 물질변환 및 항성 에너지 수집 기술이 공존하는 미래 문명의 다층적 에너지 공급 모형을 제안하였다. 핵융합은 분산형 에너지 공급에, 물질변환은 고밀도 에너지 수요에, 항성 에너지 수집은 초대규모 우주 기반시설에 비교우위를 가질 가능성이 있다. 에너지 공급량과 인지 자원 사이의 관계를 수리적으로 정의하고, 전뇌화 인간 및 인공지능을 포함하는 문명의 부양 한계를 분석하였다.
@@ -380,18 +412,23 @@ $r$: 인지 자원 순증가율, $K(t)$: 기술·기반시설 발전에 따라 �
 
 향후 연구에서는 항성계 자원 분포, 발전시설 건설 비용, 연산 장치의 성능 향상, 폐열 처리 구조 및 인지 주체의 구성 비율을 반영한 동적 시뮬레이션이 필요하다.
 
+\section*{AI 활용 고지}
+
+2026년 12월 26일 개정에서 Claude(Anthropic)를 사용해 서지를 Crossref 기록과 대조하고, 본문 인용 표시와 표 제목, 한계 절을 보완했다.
+
 \section*{참고문헌}
 
-\begin{itemize}
-  \item Dirac, P. A. M. (1931). Quantised singularities in the electromagnetic field. \textit{Proceedings of the Royal Society A}, 133, 60--72.
-  \item Dyson, F. J. (1960). Search for artificial stellar sources of infrared radiation. \textit{Science}, 131, 1667--1668.
-  \item Landauer, R. (1961). Irreversibility and heat generation in the computing process. \textit{IBM Journal of Research and Development}, 5, 183--191.
-  \item Kardashev, N. S. (1964). Transmission of information by extraterrestrial civilizations. \textit{Soviet Astronomy}, 8, 217--221.
-  \item Rubakov, V. A. (1981). Superheavy magnetic monopoles and proton decay. \textit{JETP Letters}, 33, 644--646.
-  \item Callan, C. G. (1982). Dyon-fermion dynamics. \textit{Physical Review D}, 26, 2058.
-  \item Bekenstein, J. D. (1981). Universal upper bound on the entropy-to-energy ratio for bounded systems. \textit{Physical Review D}, 23, 287--298.
-  \item Lloyd, S. (2000). Ultimate physical limits to computation. \textit{Nature}, 406, 1047--1054.
-  \item Sandberg, A., \& Bostrom, N. (2008). Whole Brain Emulation: A Roadmap. Future of Humanity Institute, University of Oxford.
-  \item Lubin, P. (2016). A roadmap to interstellar flight. \textit{Journal of the British Interplanetary Society}, 69, 40--72.
+\begin{itemize}[label={},leftmargin=1.5em,itemindent=-1.5em]
+  \item Bekenstein, J. D. (1981). Universal upper bound on the entropy-to-energy ratio for bounded systems. \textit{Physical Review D}, 23(2), 287–298. \url{https://doi.org/10.1103/PhysRevD.23.287}
+  \item Callan, C. G. (1982). Dyon-fermion dynamics. \textit{Physical Review D}, 26, 2058. \url{https://doi.org/10.1103/PhysRevD.26.2058}
+  \item Dirac, P. A. M. (1931). Quantised singularities in the electromagnetic field. \textit{Proceedings of the Royal Society A}, 133, 60–72. \url{https://doi.org/10.1098/rspa.1931.0130}
+  \item Dyson, F. J. (1960). Search for artificial stellar sources of infrared radiation. \textit{Science}, 131, 1667–1668. \url{https://doi.org/10.1126/science.131.3414.1667}
+  \item Kardashev, N. S. (1964). Transmission of information by extraterrestrial civilizations. \textit{Soviet Astronomy}, 8, 217–221.
+  \item Landauer, R. (1961). Irreversibility and heat generation in the computing process. \textit{IBM Journal of Research and Development}, 5, 183–191. \url{https://doi.org/10.1147/rd.53.0183}
+  \item Lloyd, S. (2000). Ultimate physical limits to computation. \textit{Nature}, 406, 1047–1054. \url{https://doi.org/10.1038/35023282}
+  \item Lubin, P. (2016). A roadmap to interstellar flight. \textit{Journal of the British Interplanetary Society}, 69, 40–72.
+  \item Rubakov, V. A. (1981). Superheavy magnetic monopoles and proton decay. \textit{JETP Letters}, 33, 644–646.
+  \item Sandberg, A., \& Bostrom, N. (2008). \textit{Whole Brain Emulation: A Roadmap}. Future of Humanity Institute, University of Oxford.
 \end{itemize}
+
 \end{document}
