@@ -18,7 +18,7 @@
 
 ## 구성
 
-- [`paper.md`](paper.md) — 논문 본문 (수식·표 포함)
+- [`paper.md`](paper.md) ([`paper.tex`](paper.tex) · [`paper.pdf`](paper.pdf)) — 논문 본문 (한국어) · [`paper.en.md`](paper.en.md) ([`paper.en.tex`](paper.en.tex) · [`paper.en.pdf`](paper.en.pdf)) · [`paper.zh.md`](paper.zh.md) ([`paper.zh.tex`](paper.zh.tex) · [`paper.zh.pdf`](paper.zh.pdf))
 - [`review.md`](review.md) — Gemini AI 리뷰 요약 (수리 검증, 대폭 수정 지적, 수정 로드맵). AI 생성 리뷰이며, 그 안의 최신 문헌·수치 주장은 독립 검증되지 않았다.
 - `LICENSE` — Apache-2.0
 
