@@ -84,6 +84,26 @@ def _feasible(demand, budget):
     return all(q <= budget for q in demand) and math.fsum(demand) <= budget
 
 
+def _objective_term(utility, penalty, q):
+    """Evaluate the same log utility while reducing near-linear cancellation.
+
+    For small q, expand utility * (log1p(q) - q) and add
+    (utility - penalty) * q. Scaling before multiplying by q again also
+    avoids losing q**2 to underflow when utility is large. This remains
+    floating-point arithmetic, not a formally certified interval result.
+    """
+    if q > 0.125:
+        return utility * math.log1p(q) - penalty * q
+    term = -(utility * q) * q / 2
+    terms = [term]
+    for degree in range(3, 65):
+        term *= -q * (degree - 1) / degree
+        terms.append(term)
+        if abs(term) <= sys.float_info.epsilon * abs(math.fsum(terms)):
+            break
+    return math.fsum([(utility - penalty) * q, *terms])
+
+
 def allocate(weights, benefits, costs, cost_weight=0.0, budget=1.0):
     """Return the unique optimum up to floating-point precision.
 
@@ -104,7 +124,10 @@ def allocate(weights, benefits, costs, cost_weight=0.0, budget=1.0):
     else:
         lower = 0.0
         # upper is feasible (all demands zero); lower is infeasible.
-        for _ in range(256):
+        # A fixed 256 steps can stop far from a root when parameters span
+        # many binary exponents. Allow the full binary64 exponent range,
+        # and only accept adjacent representable bracket endpoints.
+        for _ in range(2200):
             midpoint = lower / 2 + upper / 2
             if midpoint == lower or midpoint == upper:
                 break
@@ -113,11 +136,13 @@ def allocate(weights, benefits, costs, cost_weight=0.0, budget=1.0):
                 upper = midpoint
             else:
                 lower = midpoint
+        else:
+            raise ArithmeticError("dual bisection did not reach adjacent floats")
         multiplier = upper
         q = _demand(utilities, penalties, multiplier)
 
     objective = math.fsum(
-        u * math.log1p(part) - c * part
+        _objective_term(u, c, part)
         for part, u, c in zip(q, utilities, penalties)
     )
     return Allocation(q, multiplier, objective, max(0.0, budget - math.fsum(q)))

@@ -53,7 +53,7 @@ def main():
     study = tests(ROOT)
     parent = tests(ROOT.parents[1] / "tests")
     receipt = {
-        "version": "0.2.0", "source_audit_date": "2026-12-28",
+        "version": "0.3.0", "source_audit_date": "2026-12-28",
         "python": platform.python_version(), "fetch_requested": args.fetch,
         "brain_table_reextracted": args.fetch, "stress_reanalysis_executed": has_stress_data,
         "study_tests": study, "parent_tests": parent,

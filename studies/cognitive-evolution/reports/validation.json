@@ -1,12 +1,12 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "source_audit_date": "2026-12-28",
   "python": "3.12.16",
   "fetch_requested": true,
   "brain_table_reextracted": true,
   "stress_reanalysis_executed": true,
   "study_tests": {
-    "tests_run": 31,
+    "tests_run": 33,
     "skipped": 0,
     "skip_reasons": [],
     "failures": 0,
@@ -21,7 +21,7 @@
     "errors": 0,
     "successful": true
   },
-  "total_tests_run": 35,
+  "total_tests_run": 37,
   "total_skipped": 0,
   "all_tests_successful": true,
   "outputs_sha256": {

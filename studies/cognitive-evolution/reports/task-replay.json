@@ -1,0 +1,476 @@
+{
+  "schema_version": "1.0",
+  "scope": "Real nonhuman CPU execution using synthetic fixed inputs and allocation weights",
+  "command": "python task_replay.py",
+  "python_version": "3.12.16",
+  "input_reproducibility": "Fixed seeds and generation code; runtime rates are not deterministic",
+  "input_manifest": {
+    "sort_512": {
+      "input_seed": 20261228,
+      "generation": "random.Random(seed).shuffle(list(range(512)))",
+      "input_items": 512,
+      "success_rule": "fresh sorted(input) equals list(range(512))"
+    },
+    "parse_json_64": {
+      "input_seed": 20261229,
+      "input_records": 64,
+      "payload_bytes_utf8": 4276,
+      "generation": "fixed schema and seeded integers; see workloads()",
+      "success_rule": "fresh json.loads(payload) equals full original structure"
+    }
+  },
+  "clock": {
+    "all_timestamps_from": "time.perf_counter_ns",
+    "unit": "nanoseconds",
+    "monotonic": true,
+    "nominal_resolution_seconds": 1e-09,
+    "resolution_is_not_an_accuracy_guarantee": true
+  },
+  "timing": {
+    "program_start_perf_counter_ns": 2691127435105,
+    "measurement_end_perf_counter_ns": 2693228442770,
+    "elapsed_seconds_before_report_serialization": 2.101007665,
+    "nominal_workload_seconds": 2.1,
+    "sleep_calls": 0,
+    "scope": "Wall time includes work, correctness checks and timing-loop overhead; OS preemption is not removed",
+    "availability_definition": "No intentionally unavailable interval within held-out blocks; a=1 is a schedule convention, not measured CPU utilization or human attention"
+  },
+  "calibration_segments": {
+    "sort_512": {
+      "task": "sort_512",
+      "start_perf_counter_ns": 2691127969298,
+      "end_perf_counter_ns": 2691427985905,
+      "planned_active_ns": 300000000,
+      "active_elapsed_ns": 300016607,
+      "active_elapsed_seconds": 0.300016607,
+      "attempts": 12638,
+      "successes": 12638,
+      "failures": 0,
+      "exception_count": 0,
+      "first_exceptions": [],
+      "attempts_per_active_second": 42124.33480390637,
+      "success_probability": 1.0,
+      "successful_jobs_per_active_second": 42124.33480390637,
+      "deadline_overshoot_ns": 16607
+    },
+    "parse_json_64": {
+      "task": "parse_json_64",
+      "start_perf_counter_ns": 2691428034473,
+      "end_perf_counter_ns": 2691728057703,
+      "planned_active_ns": 300000000,
+      "active_elapsed_ns": 300023230,
+      "active_elapsed_seconds": 0.30002323,
+      "attempts": 7071,
+      "successes": 7071,
+      "failures": 0,
+      "exception_count": 0,
+      "first_exceptions": [],
+      "attempts_per_active_second": 23568.175037646255,
+      "success_probability": 1.0,
+      "successful_jobs_per_active_second": 23568.175037646255,
+      "deadline_overshoot_ns": 23230
+    }
+  },
+  "held_out_blocks": [
+    {
+      "block": "equal",
+      "synthetic_weights": {
+        "sort_512": 1,
+        "parse_json_64": 1
+      },
+      "task_execution_order": [
+        "sort_512",
+        "parse_json_64"
+      ],
+      "planned_active_budget_ns": 500000000,
+      "start_perf_counter_ns": 2691728108182,
+      "end_perf_counter_ns": 2692228189979,
+      "wall_elapsed_ns": 500081797,
+      "wall_elapsed_seconds": 0.500081797,
+      "available_wall_time_ns": 500081797,
+      "availability_fraction": 1.0,
+      "planned_unavailable_ns": 0,
+      "intentional_idle_ns": 0,
+      "measured_task_active_ns": 500057085,
+      "unassigned_scheduler_and_bookkeeping_overhead_ns": 24712,
+      "sum_actual_allocation_fractions": 0.9999505840841474,
+      "segments": [
+        {
+          "task": "sort_512",
+          "start_perf_counter_ns": 2691728108862,
+          "end_perf_counter_ns": 2691978125044,
+          "planned_active_ns": 250000000,
+          "active_elapsed_ns": 250016182,
+          "active_elapsed_seconds": 0.250016182,
+          "attempts": 10569,
+          "successes": 10569,
+          "failures": 0,
+          "exception_count": 0,
+          "first_exceptions": [],
+          "attempts_per_active_second": 42273.26373618489,
+          "success_probability": 1.0,
+          "successful_jobs_per_active_second": 42273.26373618489,
+          "deadline_overshoot_ns": 16182,
+          "synthetic_allocation_weight": 1,
+          "planned_allocation_fraction": 0.5,
+          "actual_fraction_of_available_wall_time": 0.49995057508561946,
+          "calibration_attempts_per_active_second_used": 42124.33480390637,
+          "calibration_success_probability_used": 1.0,
+          "prospective_prediction_from_planned_time": {
+            "predicted_successes": 10531.083700976595,
+            "observed_successes": 10569,
+            "observed_minus_predicted_successes": 37.91629902340537,
+            "relative_error_observed_minus_predicted_over_predicted": 0.0036004175923403992
+          },
+          "calibration_prediction_conditioned_on_actual_exposure": {
+            "predicted_successes": 10531.765356962389,
+            "observed_successes": 10569,
+            "observed_minus_predicted_successes": 37.23464303761102,
+            "relative_error_observed_minus_predicted_over_predicted": 0.0035354607490372704
+          },
+          "observed_successes_per_block_wall_second": 21134.542515651694,
+          "same_block_accounting_identity_only": {
+            "a_times_q_times_observed_r_times_observed_p": 21134.542515651698,
+            "observed_successes_per_block_wall_second": 21134.542515651694,
+            "is_out_of_sample_prediction": false
+          }
+        },
+        {
+          "task": "parse_json_64",
+          "start_perf_counter_ns": 2691978137404,
+          "end_perf_counter_ns": 2692228178307,
+          "planned_active_ns": 250000000,
+          "active_elapsed_ns": 250040903,
+          "active_elapsed_seconds": 0.250040903,
+          "attempts": 5391,
+          "successes": 5391,
+          "failures": 0,
+          "exception_count": 0,
+          "first_exceptions": [],
+          "attempts_per_active_second": 21560.472447981843,
+          "success_probability": 1.0,
+          "successful_jobs_per_active_second": 21560.472447981843,
+          "deadline_overshoot_ns": 40903,
+          "synthetic_allocation_weight": 1,
+          "planned_allocation_fraction": 0.5,
+          "actual_fraction_of_available_wall_time": 0.5000000089985279,
+          "calibration_attempts_per_active_second_used": 23568.175037646255,
+          "calibration_success_probability_used": 1.0,
+          "prospective_prediction_from_planned_time": {
+            "predicted_successes": 5892.043759411564,
+            "observed_successes": 5391,
+            "observed_minus_predicted_successes": -501.04375941156377,
+            "relative_error_observed_minus_predicted_over_predicted": -0.08503734525243968
+          },
+          "calibration_prediction_conditioned_on_actual_exposure": {
+            "predicted_successes": 5893.007768475129,
+            "observed_successes": 5391,
+            "observed_minus_predicted_successes": -502.0077684751286,
+            "relative_error_observed_minus_predicted_over_predicted": -0.08518701963378335
+          },
+          "observed_successes_per_block_wall_second": 10780.236418003433,
+          "same_block_accounting_identity_only": {
+            "a_times_q_times_observed_r_times_observed_p": 10780.236418003435,
+            "observed_successes_per_block_wall_second": 10780.236418003433,
+            "is_out_of_sample_prediction": false
+          }
+        }
+      ],
+      "total_successes_bookkeeping_only": 15960,
+      "total_prediction_given_actual_exposure": {
+        "predicted_successes": 16424.773125437518,
+        "observed_successes": 15960,
+        "observed_minus_predicted_successes": -464.7731254375176,
+        "relative_error_observed_minus_predicted_over_predicted": -0.028297080385098903
+      },
+      "total_prediction_from_planned_time": {
+        "predicted_successes": 16423.127460388157,
+        "observed_successes": 15960,
+        "observed_minus_predicted_successes": -463.1274603881575,
+        "relative_error_observed_minus_predicted_over_predicted": -0.028199711748276936
+      },
+      "integrity": {
+        "nonnegative_unassigned_time": true,
+        "segments_nonoverlapping": true,
+        "all_outputs_correct": true
+      }
+    },
+    {
+      "block": "sort_priority",
+      "synthetic_weights": {
+        "sort_512": 3,
+        "parse_json_64": 1
+      },
+      "task_execution_order": [
+        "parse_json_64",
+        "sort_512"
+      ],
+      "planned_active_budget_ns": 500000000,
+      "start_perf_counter_ns": 2692228243544,
+      "end_perf_counter_ns": 2692728292361,
+      "wall_elapsed_ns": 500048817,
+      "wall_elapsed_seconds": 0.500048817,
+      "available_wall_time_ns": 500048817,
+      "availability_fraction": 1.0,
+      "planned_unavailable_ns": 0,
+      "intentional_idle_ns": 0,
+      "measured_task_active_ns": 500021527,
+      "unassigned_scheduler_and_bookkeeping_overhead_ns": 27290,
+      "sum_actual_allocation_fractions": 0.9999454253283435,
+      "segments": [
+        {
+          "task": "parse_json_64",
+          "start_perf_counter_ns": 2692228244168,
+          "end_perf_counter_ns": 2692353259210,
+          "planned_active_ns": 125000000,
+          "active_elapsed_ns": 125015042,
+          "active_elapsed_seconds": 0.125015042,
+          "attempts": 2935,
+          "successes": 2935,
+          "failures": 0,
+          "exception_count": 0,
+          "first_exceptions": [],
+          "attempts_per_active_second": 23477.17485068717,
+          "success_probability": 1.0,
+          "successful_jobs_per_active_second": 23477.17485068717,
+          "deadline_overshoot_ns": 15042,
+          "synthetic_allocation_weight": 1,
+          "planned_allocation_fraction": 0.25,
+          "actual_fraction_of_available_wall_time": 0.25000567494593234,
+          "calibration_attempts_per_active_second_used": 23568.175037646255,
+          "calibration_success_probability_used": 1.0,
+          "prospective_prediction_from_planned_time": {
+            "predicted_successes": 2946.021879705782,
+            "observed_successes": 2935,
+            "observed_minus_predicted_successes": -11.021879705781885,
+            "relative_error_observed_minus_predicted_over_predicted": -0.0037412755762977006
+          },
+          "calibration_prediction_conditioned_on_actual_exposure": {
+            "predicted_successes": 2946.376392194698,
+            "observed_successes": 2935,
+            "observed_minus_predicted_successes": -11.376392194697928,
+            "relative_error_observed_minus_predicted_over_predicted": -0.003861146941319292
+          },
+          "observed_successes_per_block_wall_second": 5869.426944369713,
+          "same_block_accounting_identity_only": {
+            "a_times_q_times_observed_r_times_observed_p": 5869.426944369714,
+            "observed_successes_per_block_wall_second": 5869.426944369713,
+            "is_out_of_sample_prediction": false
+          }
+        },
+        {
+          "task": "sort_512",
+          "start_perf_counter_ns": 2692353271183,
+          "end_perf_counter_ns": 2692728277668,
+          "planned_active_ns": 375000000,
+          "active_elapsed_ns": 375006485,
+          "active_elapsed_seconds": 0.375006485,
+          "attempts": 13915,
+          "successes": 13915,
+          "failures": 0,
+          "exception_count": 0,
+          "first_exceptions": [],
+          "attempts_per_active_second": 37106.02497980802,
+          "success_probability": 1.0,
+          "successful_jobs_per_active_second": 37106.02497980802,
+          "deadline_overshoot_ns": 6485,
+          "synthetic_allocation_weight": 3,
+          "planned_allocation_fraction": 0.75,
+          "actual_fraction_of_available_wall_time": 0.7499397503824111,
+          "calibration_attempts_per_active_second_used": 42124.33480390637,
+          "calibration_success_probability_used": 1.0,
+          "prospective_prediction_from_planned_time": {
+            "predicted_successes": 15796.62555146489,
+            "observed_successes": 13915,
+            "observed_minus_predicted_successes": -1881.6255514648892,
+            "relative_error_observed_minus_predicted_over_predicted": -0.11911566462942448
+          },
+          "calibration_prediction_conditioned_on_actual_exposure": {
+            "predicted_successes": 15796.898727776093,
+            "observed_successes": 13915,
+            "observed_minus_predicted_successes": -1881.8987277760934,
+            "relative_error_observed_minus_predicted_over_predicted": -0.11913089779243204
+          },
+          "observed_successes_per_block_wall_second": 27827.283111040735,
+          "same_block_accounting_identity_only": {
+            "a_times_q_times_observed_r_times_observed_p": 27827.28311104074,
+            "observed_successes_per_block_wall_second": 27827.283111040735,
+            "is_out_of_sample_prediction": false
+          }
+        }
+      ],
+      "total_successes_bookkeeping_only": 16850,
+      "total_prediction_given_actual_exposure": {
+        "predicted_successes": 18743.275119970793,
+        "observed_successes": 16850,
+        "observed_minus_predicted_successes": -1893.2751199707927,
+        "relative_error_observed_minus_predicted_over_predicted": -0.10101090166219269
+      },
+      "total_prediction_from_planned_time": {
+        "predicted_successes": 18742.64743117067,
+        "observed_successes": 16850,
+        "observed_minus_predicted_successes": -1892.6474311706697,
+        "relative_error_observed_minus_predicted_over_predicted": -0.10098079463539557
+      },
+      "integrity": {
+        "nonnegative_unassigned_time": true,
+        "segments_nonoverlapping": true,
+        "all_outputs_correct": true
+      }
+    },
+    {
+      "block": "parse_priority",
+      "synthetic_weights": {
+        "sort_512": 1,
+        "parse_json_64": 3
+      },
+      "task_execution_order": [
+        "sort_512",
+        "parse_json_64"
+      ],
+      "planned_active_budget_ns": 500000000,
+      "start_perf_counter_ns": 2692728343832,
+      "end_perf_counter_ns": 2693228405402,
+      "wall_elapsed_ns": 500061570,
+      "wall_elapsed_seconds": 0.50006157,
+      "available_wall_time_ns": 500061570,
+      "availability_fraction": 1.0,
+      "planned_unavailable_ns": 0,
+      "intentional_idle_ns": 0,
+      "measured_task_active_ns": 500035858,
+      "unassigned_scheduler_and_bookkeeping_overhead_ns": 25712,
+      "sum_actual_allocation_fractions": 0.9999485823315717,
+      "segments": [
+        {
+          "task": "sort_512",
+          "start_perf_counter_ns": 2692728344416,
+          "end_perf_counter_ns": 2692853345645,
+          "planned_active_ns": 125000000,
+          "active_elapsed_ns": 125001229,
+          "active_elapsed_seconds": 0.125001229,
+          "attempts": 4623,
+          "successes": 4623,
+          "failures": 0,
+          "exception_count": 0,
+          "first_exceptions": [],
+          "attempts_per_active_second": 36983.636376887145,
+          "success_probability": 1.0,
+          "successful_jobs_per_active_second": 36983.636376887145,
+          "deadline_overshoot_ns": 1229,
+          "synthetic_allocation_weight": 1,
+          "planned_allocation_fraction": 0.25,
+          "actual_fraction_of_available_wall_time": 0.2499716764877573,
+          "calibration_attempts_per_active_second_used": 42124.33480390637,
+          "calibration_success_probability_used": 1.0,
+          "prospective_prediction_from_planned_time": {
+            "predicted_successes": 5265.541850488297,
+            "observed_successes": 4623,
+            "observed_minus_predicted_successes": -642.5418504882973,
+            "relative_error_observed_minus_predicted_over_predicted": -0.12202767896122818
+          },
+          "calibration_prediction_conditioned_on_actual_exposure": {
+            "predicted_successes": 5265.59362129577,
+            "observed_successes": 4623,
+            "observed_minus_predicted_successes": -642.5936212957704,
+            "relative_error_observed_minus_predicted_over_predicted": -0.12203631110021729
+          },
+          "observed_successes_per_block_wall_second": 9244.861587744086,
+          "same_block_accounting_identity_only": {
+            "a_times_q_times_observed_r_times_observed_p": 9244.861587744086,
+            "observed_successes_per_block_wall_second": 9244.861587744086,
+            "is_out_of_sample_prediction": false
+          }
+        },
+        {
+          "task": "parse_json_64",
+          "start_perf_counter_ns": 2692853360549,
+          "end_perf_counter_ns": 2693228395178,
+          "planned_active_ns": 375000000,
+          "active_elapsed_ns": 375034629,
+          "active_elapsed_seconds": 0.375034629,
+          "attempts": 8319,
+          "successes": 8319,
+          "failures": 0,
+          "exception_count": 0,
+          "first_exceptions": [],
+          "attempts_per_active_second": 22181.951629858693,
+          "success_probability": 1.0,
+          "successful_jobs_per_active_second": 22181.951629858693,
+          "deadline_overshoot_ns": 34629,
+          "synthetic_allocation_weight": 3,
+          "planned_allocation_fraction": 0.75,
+          "actual_fraction_of_available_wall_time": 0.7499769058438144,
+          "calibration_attempts_per_active_second_used": 23568.175037646255,
+          "calibration_success_probability_used": 1.0,
+          "prospective_prediction_from_planned_time": {
+            "predicted_successes": 8838.065639117345,
+            "observed_successes": 8319,
+            "observed_minus_predicted_successes": -519.0656391173452,
+            "relative_error_observed_minus_predicted_over_predicted": -0.05873068387498241
+          },
+          "calibration_prediction_conditioned_on_actual_exposure": {
+            "predicted_successes": 8838.881781450724,
+            "observed_successes": 8319,
+            "observed_minus_predicted_successes": -519.8817814507238,
+            "relative_error_observed_minus_predicted_over_predicted": -0.05881759642285833
+          },
+          "observed_successes_per_block_wall_second": 16635.95144893858,
+          "same_block_accounting_identity_only": {
+            "a_times_q_times_observed_r_times_observed_p": 16635.951448938577,
+            "observed_successes_per_block_wall_second": 16635.95144893858,
+            "is_out_of_sample_prediction": false
+          }
+        }
+      ],
+      "total_successes_bookkeeping_only": 12942,
+      "total_prediction_given_actual_exposure": {
+        "predicted_successes": 14104.475402746495,
+        "observed_successes": 12942,
+        "observed_minus_predicted_successes": -1162.475402746495,
+        "relative_error_observed_minus_predicted_over_predicted": -0.08241890389770412
+      },
+      "total_prediction_from_planned_time": {
+        "predicted_successes": 14103.607489605642,
+        "observed_successes": 12942,
+        "observed_minus_predicted_successes": -1161.6074896056416,
+        "relative_error_observed_minus_predicted_over_predicted": -0.08236243744458617
+      },
+      "integrity": {
+        "nonnegative_unassigned_time": true,
+        "segments_nonoverlapping": true,
+        "all_outputs_correct": true
+      }
+    }
+  ],
+  "prediction_method": {
+    "frozen_rates": "Each task uses only its preceding separate calibration segment's r and p",
+    "prospective": "predicted successes = planned task seconds * calibration r * calibration p",
+    "exposure_conditioned": "predicted successes = measured held-out active seconds * calibration r * calibration p; held-out successes are not used to fit rates",
+    "identity": "Same-block a*q*r*p equals successes/wall seconds by definition and is not prediction evidence",
+    "error_acceptance_threshold": null,
+    "interpretation": "All errors are reported; no threshold is chosen to turn prediction quality into a pass"
+  },
+  "energy": {
+    "measured": false,
+    "joules": null,
+    "successes_per_joule": null,
+    "reason": "This run does not read energy counters or infer watts from execution time"
+  },
+  "aggregate_integrity": {
+    "total_attempts": 65461,
+    "total_successes": 65461,
+    "total_failures": 0,
+    "total_exceptions": 0,
+    "every_completed_attempt_was_checked": true,
+    "all_block_integrity_checks_true": true
+  },
+  "limitations": [
+    "One process, two fixed small workloads, one calibration per task and three sequential blocks; no population inference or confidence interval",
+    "Repeated inputs remain cache-friendly; order, warm-up, clock frequency and competing load can change observed rates",
+    "Active wall time includes correctness checking and bookkeeping; it is not CPU hardware-active time",
+    "An in-flight job is completed and checked after a deadline, so measured active time may exceed its target",
+    "Task job counts have different computational meanings; combined counts are bookkeeping, not a universal capability score",
+    "Synthetic scheduling weights were not fitted to human or AI behavior; this does not test stress, cognition, emotion or consciousness",
+    "No energy, brain metabolism, CPU utilization or physical display/input timing was measured"
+  ]
+}

@@ -3,8 +3,8 @@
 
 **Cognitive Evolution across Energy Constraints, Task Allocation and Social Evaluation: Public-Data Reanalysis and a Reassessment of Human Exceptionalism**
 
-**버전:** 0.2.0 · 2026-12-28  
-**연구 유형:** 서술적 문헌 검토, 공개 표 수치 재현, 참가자별 요약자료의 탐색적 재분석, 수리 모형 및 규범적 논증  
+**버전:** 0.3.0 · 2026-12-28  
+**연구 유형:** 서술적 문헌 검토, 공개 자료 재분석, Lean 형식 검증, 수치 교차검사 및 비인간 실행 시연  
 **상태:** 동료심사 전 작업 원고(working paper). 저자·기여자 표기 확정 및 연구자 검토 필요.  
 **키워드:** 비교인지, 뇌 에너지, 급성 스트레스, 자원 배분, 재현성, 심적 평가, 기능적 정서, 인지자원
 
@@ -12,9 +12,13 @@
 
 인지능력, 현재 발휘되는 수행, 그 수행에 부여하는 인간다움의 평가는 어떤 관계에 있는가? 본 연구는 장기적인 인지 투자, 단기적인 과제 배분, 사회적 평가를 서로 다른 시간척도와 변수로 분리한다. 기존 비교인지·에너지 문헌의 13개 DOI를 확인하고 두 공개 자료를 실제로 확보해 분석했다. Herculano-Houzel(2011)의 종별 집계표 16행 중 전체 뇌 6종을 사용한 로그 회귀에서 대사량의 뇌 질량 지수 0.87285와 신경세포 수 지수 0.98829를 얻어 출판값 0.873과 0.988을 반올림 범위에서 재현했다. 이는 소표본의 기술적 재계산이며 지능의 종간 배수나 보편 대사 법칙의 검증이 아니다. Shields 등(2024)의 155명 참가자별 요약자료에서는 오류 후 지연의 산술평균 차이가 100.27 ms였으나, 20% 절사평균 차이는 58.31 ms였고 다중비교 후 판정도 달랐다. 따라서 단일한 생존모드가 모든 인지 수행을 낮춘다는 명제를 채택하지 않는다. 실제 활성 시간을 분모로 한 시도 속도와 과제 배분율을 구분하는 처리량 모형 및 실행 가능한 설명용 배분 최적화를 제안한다. 시대별 인간성 판단은 조사 응답의 문제로, AI의 기능적 정서와 내성은 주관적 경험의 문제와 구분한다. 신규 인간·동물 실험, 원래 스트레스 논문의 Bayesian 모형 재실행, 역사적 규범 변화의 실증 및 AI 의식 검증은 수행하지 않았다.
 
+v0.3.0에서는 Lean 4로 새 모형 정리 75개와 상위 에너지 모형의 기존 정리 22개를 검사하고, 보조 선언을 포함한 143개 선언의 전이 공리 의존성을 감사했다. 독립 최적화 비교 48건과 실제 CPU 작업 시연은 계산·측정 절차의 실행 가능성을 보여 준다. 실수 모형의 정리는 인간의 인지 기제나 Python 부동소수점 실행 전체의 정확성을 증명하지 않는다.
+
 ### Abstract
 
 This working paper separates long-run cognitive investment, short-run task allocation, and social evaluation. We audit the original thirteen DOI-linked references and execute two public-data analyses. Log–log regressions of six whole-brain species aggregates from Herculano-Houzel (2011) recover published glucose-scaling exponents: 0.87285 for brain mass and 0.98829 for neuron count. These calculations reproduce descriptive statistics without establishing a universal scaling law or a species intelligence ranking. An independent analysis of 155 participant summaries from Shields et al. (2024) finds a 100.27 ms arithmetic-mean stress–control contrast in post-error slowing, compared with 58.31 ms under a 20% trimmed-mean estimand; multiplicity-adjusted conclusions also differ. This estimator sensitivity motivates task-specific hypotheses rather than a universal survival-mode deficit. We extend task throughput by distinguishing allocated time from within-task processing rates and implement an explicitly synthetic concave allocation model. Historical judgments of humanity, functional AI emotion, subjective experience and moral status remain distinct targets. This is a narrative synthesis with exploratory secondary analyses, not a systematic review, a rerun of the original Bayesian stress models, a new human or animal experiment, or a validation of consciousness claims.
+
+Version 0.3.0 adds Lean 4 checks of 75 new model theorems and 22 inherited algebraic theorems, with an axiom audit of 143 declarations including generated helpers. Forty-eight independent numerical optimizer comparisons and a real CPU task replay establish executable procedures. These exact-real results do not validate human cognitive mechanisms or constitute a refinement proof of all Python floating-point operations.
 
 ## 1. 서론: 연구 문제와 범위
 
@@ -41,6 +45,8 @@ This working paper separates long-run cognitive investment, short-run task alloc
 | E: 경험적 관찰 | 출판된 관찰 또는 실험 | 조류의 신경세포 수, BCI 과제 수행 시간 |
 | R: 자료 재계산 | 확보한 공개 자료로 직접 계산 | 뇌 대사 지수, 스트레스 요약자료의 새로운 집단 차이 |
 | M: 모형 결과 | 가정으로부터 도출된 수학적 결과 | 정규분포 중첩, 유한 투자 최적점 |
+| F: 형식 검증 | 고정한 정의·가정 아래의 기계 검사된 증명 | 투자 최적성·유일성, 배분 KKT, 처리량 항등식 |
+| I: 구현 관측 | 실제 프로그램 실행에서 기록한 값 | 독립 최적화 비교, 처리 시간, 새 구간의 예측 오차 |
 | H: 가설 | 경험적 검증이 필요한 주장 | 특정 인지 과제의 종간 분포 중첩 |
 | S: 시나리오 | 미래 가능성을 탐색하는 조건부 서술 | 고대역폭 신경 인터페이스, 초지능 |
 | N: 규범적 제안 | 가치 전제를 포함한 권고 | 철회 가능한 동의, 정신적 사생활 |
@@ -149,7 +155,7 @@ $K_t$는 과제별로 정의한 지식 재고, $\delta$는 소실률, $u_t$는 �
 
 $$C_d=\sum_i N_i a_i r_{id}p_{id},\qquad \eta_d=C_d/P_{\rm system}.$$
 
-$N_i$는 시스템 수, $a_i\in[0,1]$는 가용률, $r_{id}$는 과제 시도 수/초, $p_{id}$는 공통 평가기준에서의 성공률이다. $C_d$의 단위는 성공 과제/초, 전체 전력 $P_{\rm system}>0$은 W, $\eta_d$는 성공 과제/J이다. 병렬 처리 독립성과 동일 과제 정의를 가정하며, 통신·검증·중복 비용이 있으면 실제 처리량은 달라진다. 인간의 경우 뇌 전력만 포함한 수치와 인체·생활 인프라 전체를 포함한 수치를 구분해야 하며, AI의 경우 가속기 외에도 메모리·네트워크·냉각·전력변환 및 학습 비용의 경계를 명시해야 한다.
+$N_i$는 시스템 수, $a_i\in[0,1]$는 전체 관측 시간 중 가용 시간의 비율, $r_{id}$는 **가용 시간 1초당** 과제 시도 수, $p_{id}$는 공통 평가기준에서의 성공률이다. $r_{id}$에는 가용 시간 내의 과제 배분이 이미 포함된다. $C_d$의 단위는 전체 관측 시간 1초당 성공 과제 수, 전체 전력 $P_{\rm system}>0$은 W, $\eta_d$는 성공 과제/J이다. 병렬 처리 독립성과 동일 과제 정의를 가정하며, 통신·검증·중복 비용이 있으면 실제 처리량은 달라진다. 인간의 경우 뇌 전력만 포함한 수치와 인체·생활 인프라 전체를 포함한 수치를 구분해야 하며, AI의 경우 가속기 외에도 메모리·네트워크·냉각·전력변환 및 학습 비용의 경계를 명시해야 한다.
 
 ## 6. 인공 지능, BCI와 자율성
 
@@ -254,7 +260,7 @@ Shields 등 [14]은 무작위배정한 스트레스·대조 조건에서 수정 
 
 $$C_d(t)=\sum_iN_i a_i(t)q^{\mathrm{alloc}}_{id}(t)\widetilde r_{id}(t)p_{id}(t).$$
 
-$q^{\mathrm{alloc}}$은 사용 가능한 시간 중 과제 $d$에 배정한 비율, $\widetilde r$은 해당 과제의 활성 시간 1초당 시도 수다. 서로 배타적인 과제에서는 $\sum_dq^{\mathrm{alloc}}_{id}\le1$이다. 기존 $r_{id}$가 이미 전체 시간당 시도 수라면 배분율을 다시 곱하지 않는다. 이는 $r=q^{\mathrm{alloc}}\widetilde r$로 분해할 근거가 있을 때만 적용한다. 상위 원고의 품질 계수 $q_i$와도 다른 변수다.
+$q^{\mathrm{alloc}}$은 사용 가능한 시간 중 과제 $d$에 배정한 비율, $\widetilde r$은 해당 과제의 활성 시간 1초당 시도 수다. 서로 배타적인 과제에서는 $\sum_dq^{\mathrm{alloc}}_{id}\le1$이다. 5절의 가용 시간당 시도율은 $r=q^{\mathrm{alloc}}\widetilde r$이므로 여기에 배분율을 다시 곱하지 않는다. 전체 관측 시간당 시도율 $r^{\mathrm{obs}}=a q^{\mathrm{alloc}}\widetilde r$을 사용하면 $C_d=\sum_iN_i r^{\mathrm{obs}}_{id}p_{id}$이며 $a$와 $q^{\mathrm{alloc}}$을 모두 다시 곱하지 않는다. 이 분모의 구분은 실제 시간 기록과 일치해야 한다. 상위 원고의 품질 계수 $q_i$와도 다른 변수다.
 
 이 확장에서는 같은 잠재 능력이라도 시간 가용성·주의 배분·동기·과제 난도에 따라 관측 처리량이 달라질 수 있다. 특정 과제에서 시간 배분이 줄어드는 것과 전체 능력이 사라지는 것은 다르다. 한 종류의 점수만으로 잠재 능력·배분·속도·정확도를 동시에 식별할 수 없으므로 복수 과제와 직접 시간 기록이 필요하다. 행동 자료만으로 $\eta_d$를 계산하지 않으며, 성공 과제/J에는 별도의 전력 계측이 필요하다.
 
@@ -281,6 +287,66 @@ $$q_d^*=\max\left(0,\frac{w_db_d}{\lambda k_d+\nu}-1\right),\qquad
 | 동일 중요도, 유효 비용 2 | 0.0 | 0.0 | 한계비용이 초기 한계편익 이상 |
 
 표의 과제 이름도 설명용이다. 실제 위협이 반드시 이 가중치를 만든다는 주장은 아니다. 전체 8개 조건과 입력값은 [합성 시나리오](simulation_results.csv)에 있으며, 실증 데이터와 다른 파일로 제공한다. 이 계산은 선택한 목적함수의 구현 가능성을 검증한다. 실제 뇌가 이 함수를 최적화하거나 스트레스 효과가 이 기제로 발생했다는 경험적 검증은 아니다.
+
+### 8.3 Lean으로 확인한 수학적 범위
+
+Lean 4.19.0과 Mathlib 커밋 `c44e0c8ee63ca166450922a373c7409c5d26b00b`를 고정했다. [형식 검증 프로젝트](formal/README.md)는 새로운 정리 75개와 상위 모형의 기존 정리 22개, 합계 **97개의 이름 있는 정리·보조정리**를 포함한다. 통합 빌드 뒤 증명 소스를 경고도 오류로 취급하는 설정으로 다시 검사했다. 자동 생성 보조항을 포함한 **143개 선언**의 전이 공리 의존성은 `propext`, `Classical.choice`, `Quot.sound`만 허용하는 감사에 통과했다. 미완성 증명을 허용하거나 결론을 새 공리로 선언하지 않았다. 외부 독립 커널을 별도로 실행한 결과는 아니다. 실제 실행·소스 해시는 [검증 기록](reports/formal-validation.json)에 제공한다.
+
+| 대상 | 정리 수 | 확인한 명제와 조건 |
+|---|---:|---|
+| 투자 모형 | 27 | $A\ge0,c>0,d\ge0,B\ge0$에서 분기별 닫힌 해의 허용성·전역 최적성·유일성 |
+| 배분 모형 | 20 | KKT·예산 상보성 아래 전역 최적성, 양의 효용에서 유일성, 양의 분모의 배분식, 근사 잔차 상계 |
+| 처리량 | 28 | 비음수성·상한·조건부 단조성, 중복 적용, 재척도 불변성과 식별 한계, 같은 블록의 회계 항등식 |
+| 상위 에너지 모형 | 22 | 기존 대수 관계와 온도·용량의 조건부 경계 |
+
+투자 모형의 증명은 로그 접선 부등식에서 출발한다. 비교정태 편미분식, 정규분포 중첩 또는 경험적 계수의 정확성까지 모두 형식화한 것은 아니다. 배분식의 최적성 정리는 승수가 예산 및 상보성 조건을 만족할 때 적용되며, Python 이분법의 모든 부동소수점 실행을 그 정리로 곧바로 정당화하지 않는다. 실수 타입은 물리 단위를 자동 검사하지 않으며, 실수로 완화한 시스템 수의 정리는 실제 정수 인구의 측정도 아니다.
+
+근사 배분 $q$와 비교 배분 $x$가 모두 허용된다고 하자. $u_i=w_ib_i$, $c_i=\lambda k_i$, $m_i=u_i/(1+q_i)-c_i$로 두고, $\nu,\varepsilon\ge0$, $m_i\le\nu+\varepsilon$, $(\nu-m_i)q_i\le\delta_i$이면 다음 실수 상계를 증명했다.
+
+$$J(x)-J(q)\le\nu\left(B-\sum_iq_i\right)+\varepsilon B+\sum_i\delta_i.$$
+
+이 상계는 가정이 만족되는 정확한 실수 명제다. 아래 Python 진단은 같은 식을 일반 부동소수점으로 계산하며, 구간 산술로 가정을 인증한 값은 아니다.
+
+### 8.4 수치 구현과 실제 실행 속도
+
+기존 256회 이분법 상한이 큰 계수 범위에서 승수를 충분히 좁히지 못하고 거의 전체 예산을 남기는 사례를 발견했다. 인접한 부동소수점 구간에 도달하도록 반복 허용 범위를 늘리고, 미수렴은 명시적으로 실패하게 했다. 작은 배분에서의 목적함수 상쇄도 동일한 로그 식의 안정적인 급수 평가로 줄였다. [수정 기록](reports/implementation-bugfix.md)은 입력과 기존 실패를 공개한다. 두 회귀 검사는 자원 배정 및 100자리 Decimal 평가와의 비교를 수행한다.
+
+별도 SciPy SLSQP 최적화와 **48개 합성 입력**을 비교했다. 과제 수는 2·4·8·16, $u_i\in[0.1,10]$, $c_i\in[0,2]$, $B\in[0.1,1]$이고 고정 시드를 사용했다. 사전 코드에 명시한 수치 비교 기준을 48건 모두 통과했으며, 목적함숫값의 최대 절대 차이는 $2.674\times10^{-12}$, 부동소수점 잔차 상계 진단의 최댓값은 $3.011\times10^{-15}$였다. 이는 모든 실수 또는 모든 binary64 입력에 대한 구현 정확성 증명이 아니다.
+
+같은 실행 환경에서 5회 예열 뒤 크기별 31회 측정한 계산 시간은 다음과 같다. 공유 환경의 부하·CPU 조건에 영향을 받는 관측값이며 배포 환경의 성능 보장은 아니다.
+
+| 과제 수 | 중앙 실행시간 (ms) | 95백분위 실행시간 (ms) |
+|---|---:|---:|
+| 2 | 0.0538 | 0.0820 |
+| 8 | 0.0930 | 0.1290 |
+| 32 | 0.2539 | 0.3370 |
+| 128 | 0.8272 | 0.9566 |
+| 512 | 2.8041 | 3.3328 |
+
+원 입력, 환경, 모든 측정값과 비교 결과는 [수치 검증 기록](reports/practical-validation.json)에 있다. 공개 자료 재분석 및 Python 단위 검사는 연구 폴더 33개와 상위 저장소 4개, 총 **37개**가 통과했다.
+
+### 8.5 회계 항등식과 독립 예측의 구분
+
+동일 블록의 가용 시간 $T_a$, 과제 활성 시간 $T_d$, 전체 관측 시간 $T$, 시도 수 $n$, 성공 수 $s$로 모든 인자를 계산하면 양의 분모 아래
+
+$$\frac{T_a}{T}\frac{T_d}{T_a}\frac{n}{T_d}\frac{s}{n}=\frac{s}{T}$$
+
+이다. Lean으로 이 항등식과 서로 다른 $(q,r)$가 같은 처리량을 만드는 재척도 예를 증명했다. 따라서 식의 같은 블록 일치는 인지 기제의 예측 성공이 아니다. 시도·활성 시간이 0인 블록은 이 분수식의 적용 범위 밖이며 별도 기록 규칙이 필요하다.
+
+이를 구분하는 작은 구현 시연에서 정수 512개 정렬과 64레코드 JSON 파싱을 실제로 실행했다. 고정 입력에 대한 매 실행 결과를 검사했고, 보정 및 검증 구간을 합쳐 **65,461회**, 측정 구간 **2.1010초**, 검사 실패·예외 **0회**를 기록했다. 가중치와 입력은 합성이지만 수행 횟수와 시간은 실제 측정이다. 작업별 0.30초 보정에서 얻은 처리율·성공률을 이후 세 검증 블록에 고정해 적용했다.
+
+| 검증 블록 | 작업 | 예측 성공 수 | 관측 성공 수 | 상대 오차 (%) |
+|---|---|---:|---:|---:|
+| 동일 배분 | 정렬 | 10,531.77 | 10,569 | +0.35 |
+| 동일 배분 | 파싱 | 5,893.01 | 5,391 | −8.52 |
+| 정렬 우선 | 정렬 | 15,796.90 | 13,915 | −11.91 |
+| 정렬 우선 | 파싱 | 2,946.38 | 2,935 | −0.39 |
+| 파싱 우선 | 정렬 | 5,265.59 | 4,623 | −12.20 |
+| 파싱 우선 | 파싱 | 8,838.88 | 8,319 | −5.88 |
+
+표의 예측은 검증 블록의 실제 과제 노출시간을 조건으로 하며 처리율·성공률은 보정 구간에서만 얻는다. 계획 배정시간을 이용한 사전 예측도 [전체 실행 기록](reports/task-replay.json)에 별도로 제공한다. 상대 오차는 $(\text{관측}-\text{예측})/\text{예측}$이다. 임의의 오차 합격 기준은 두지 않았다. 캐시, 작업 순서, 주파수와 경쟁 부하를 통제한 대규모 성능 연구가 아니며 서로 다른 작업의 수를 합친 값은 단순 실행 집계다. 이 시연은 시간 배분·결과 검사·별도 보정 예측을 구현할 수 있음을 보여 주지만 인간 인지의 실증 자료는 아니다.
+
+의도적 유휴 구간을 두지 않아 일정상 가용률을 1로 정의했으며, 이를 인간 주의나 실제 CPU 점유율 측정으로 해석하지 않는다. 이 환경에는 접근 가능한 `energy_uj` 계측 파일과 `nvidia-smi`가 없었고 에너지를 측정하지 않았다. 성공/J는 산출하지 않았다. 실제 행동 연구에는 같은 참여자의 상태·선택·노출시간·시도·정확도를 함께 기록하고, 강제 노출과 자유 선택을 구분하며 별도 구간 또는 참여자에서 예측을 평가할 자료가 필요하다. 장치 시간 오차, 표본수 결정, 전력과 뇌 대사의 차이 및 각 가설의 실행 조건은 [실행가능성 검토](reports/feasibility-review.md)에 원문 출처와 함께 정리했다.
 
 ## 9. 시대에 따른 인간성 판단의 변화를 연구하는 방법
 
@@ -317,7 +383,9 @@ H5–H8은 미실험·미사전등록 제안이다. H1–H4 역시 이번 소규
 
 v0.2.0의 추가 기여는 문헌의 실존 여부와 자료·분석의 실제 접근성을 분리하여 기록하고, 공개 숫자에서 출판 지수를 재현하며, 스트레스 효과의 추정량 민감도를 확인한 것이다. 사후 선택한 분석과 작은 자료를 새로운 보편 법칙의 검증으로 승격하지 않는다. 계통 상관, 종별 측정오차, 연구 간 이질성, 스트레스 자료의 결측과 선택 편향, 측정되지 않은 추상 사고 및 실제 에너지 경계가 남은 한계다.
 
-문헌 검토는 비체계적이며 모든 최신 연구를 포괄하지 않는다. Python 검증은 자료 정합성·계산·모형 내부 일관성 및 명시한 재분석에 한정된다. 새로운 표본의 독립 재현, 원래 Bayesian 스트레스 분석, 정식 동료심사, 저자 기여 확정, 이번 확장의 Lean 형식 검증 및 임상·정책 실증은 수행하지 않았다. 미래 AI 시나리오는 가능성 탐색이지 기술 예측이 아니다. 별도 BCI 공개 데이터의 존재를 확인했지만 해당 장치·학습 모형의 재구현이나 임상 결과 재현은 이번 범위에 없다.
+v0.3.0은 정확한 실수 모형의 Lean 검증, 공리 의존성 감사, 실제 구현의 수치 수정 및 독립 최적화 비교를 추가했다. 같은 블록의 계산 항등식과 새 구간의 예측을 구별했으며 작은 CPU 시연에서 예측 오차가 남는 사실도 보고했다. 형식 검증은 선택한 목적함수가 인간 행동을 설명한다는 사실이나 가상의 에너지 기술이 실현된다는 사실을 보장하지 않는다. Python 실행 전체와 Lean 실수 정의 사이의 refinement 증명, 모든 부동소수점 입력의 오차 인증 및 전력 실측은 수행하지 않았다.
+
+문헌 검토는 비체계적이며 모든 최신 연구를 포괄하지 않는다. 새로운 표본의 독립 재현, 원래 Bayesian 스트레스 분석, 정식 동료심사, 저자 기여 확정 및 임상·정책 실증은 수행하지 않았다. 미래 AI 시나리오는 가능성 탐색이지 기술 예측이 아니다. 별도 BCI 공개 데이터의 존재를 확인했지만 해당 장치·학습 모형의 재구현이나 임상 결과 재현은 이번 범위에 없다.
 
 ## 12. 결론
 

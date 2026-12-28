@@ -11,3 +11,7 @@ __pycache__/
 studies/cognitive-evolution/data/raw/
 studies/cognitive-evolution/.build/
 
+
+studies/cognitive-evolution/formal/.lake/
+
+studies/cognitive-evolution/formal/.build/

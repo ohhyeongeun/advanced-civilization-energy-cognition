@@ -1,0 +1,1359 @@
+{
+  "version": "0.3.0",
+  "execution_timestamp_utc": "2026-12-28T04:58:08.715292+00:00",
+  "passed": true,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "stages": [
+    {
+      "stage": "lean-version",
+      "exit_code": 0,
+      "seconds": 0.6960742520000167
+    },
+    {
+      "stage": "lake-build",
+      "exit_code": 0,
+      "seconds": 6.825179566000315
+    },
+    {
+      "stage": "parent-fresh-check",
+      "exit_code": 0,
+      "seconds": 3.1607859359996837
+    },
+    {
+      "stage": "fresh-allocation",
+      "exit_code": 0,
+      "seconds": 3.3725054139999884
+    },
+    {
+      "stage": "fresh-investment",
+      "exit_code": 0,
+      "seconds": 5.164089795000109
+    },
+    {
+      "stage": "fresh-throughput",
+      "exit_code": 0,
+      "seconds": 3.944303687000229
+    },
+    {
+      "stage": "axiom-audit",
+      "exit_code": 0,
+      "seconds": 41.7784646250002
+    }
+  ],
+  "source_sha256": {
+    "CivilizationModel.lean": "10762875291686a53b3a708ad7f128ea7efff379707bad3c882d31f0354569c1",
+    "studies/cognitive-evolution/formal/CognitiveEvolution.lean": "d4a14841e985d2325585753c82056179bbeb4c62e495048c4c8164637da714e3",
+    "studies/cognitive-evolution/formal/CognitiveEvolution/Allocation.lean": "88b65212f19fa4ee8959b929c15eae6782503841e738dcf174cb23686c66bc9d",
+    "studies/cognitive-evolution/formal/CognitiveEvolution/Investment.lean": "5fcd74f61a66e59acc7e7982725606335167349758fa710336b52c7ea28e7320",
+    "studies/cognitive-evolution/formal/CognitiveEvolution/Throughput.lean": "5ceb02bccd9f846945923972c689e3b20924750de1f73387f2826f4b20bcd7b3"
+  },
+  "scope": "Exact-real mathematical model and original algebra; no empirical validation or Python refinement proof",
+  "trust": "Pinned Lean 4 kernel and Mathlib; standard axioms allowed; no external independent kernel run",
+  "toolchain": "leanprover/lean4:v4.19.0",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "dependency_revisions": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+  },
+  "lake_manifest_sha256": "fb5200e78f2c1ca140a0cf6928cc69aed02fa7a60e362b78a6a4e4f18ca37739",
+  "lean_version_output": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "named_theorems_by_source": {
+    "CivilizationModel.lean": 22,
+    "studies/cognitive-evolution/formal/CognitiveEvolution.lean": 0,
+    "studies/cognitive-evolution/formal/CognitiveEvolution/Allocation.lean": 20,
+    "studies/cognitive-evolution/formal/CognitiveEvolution/Investment.lean": 27,
+    "studies/cognitive-evolution/formal/CognitiveEvolution/Throughput.lean": 28
+  },
+  "named_theorems_total": 97,
+  "source_guard_passed": true,
+  "audited_declarations": [
+    {
+      "name": "CivilizationModel.carnot_cancellation",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.cognitiveTotal",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.cognitiveTotal_mono_N",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.cognitiveTotal_nonneg",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.cri",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.cri_mono",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.dysonPower",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.dysonPower_le_luminosity",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.dysonPower_mono_coverage",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.landauerEnergy",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.landauerEnergy_mono_temp",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.landauerEnergy_pos",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.lightsailForce",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.lightsailForce._proof_1",
+      "kind": "theorem",
+      "axioms": []
+    },
+    {
+      "name": "CivilizationModel.lightsailForce_eq",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.lightsailForce_mono_power",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.logisticRate",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.logisticRate_eq_zero_at_capacity",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.logisticRate_neg",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.logisticRate_pos",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.matterPower",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.matterPower_mono_eta",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.matterPower_mono_mdot",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.matterPower_nonneg",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.nmax_le_each",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.nmax_two_le",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.opsPerArea_eq",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.opsPerArea_mono_temp",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.radiatorArea",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.radiatorArea_antitone_temp",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CivilizationModel.radiatorArea_mul_flux",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.Feasible",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT",
+      "kind": "auxiliary",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT.budget_complementarity",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT.casesOn",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT.coordinate_complementarity",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT.dual_nonneg",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT.feasible",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT.marginal_le",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT.mk",
+      "kind": "auxiliary",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT.mk._flat_ctor",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT.noConfusion",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT.noConfusionType",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT.rec",
+      "kind": "auxiliary",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.KKT.recOn",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.allocation_eq_of_objective_eq_of_kkt",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.closedAllocation",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.closedAllocation_eq_zero_iff",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.closedAllocation_kkt",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.closedAllocation_nonneg",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.closedAllocation_optimal",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.closedAllocation_pos_iff",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.closedAllocation_stationarity",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.closedAllocation_unique",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.closedAllocation_zero_multiplier_optimal",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.equal_two_task_kkt",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.equal_two_task_optimal",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.kkt_linear_nonpos",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.log_one_add_tangent",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.log_one_add_tangent_strict",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.marginal",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.marginal.eq_1",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.objective",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.objective_gap_le_of_approximate_kkt",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.objective_gap_le_of_approximate_kkt._proof_1",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.objective_le_of_kkt",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.objective_lt_of_ne_of_kkt",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.payoff",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.payoff_tangent",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.payoff_tangent_strict",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Allocation.zero_allocation_optimal",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.Feasible",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.budget_is_max",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.budget_is_strict_max",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.clipped_stationary_is_max",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.clipped_stationary_is_strict_max",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.fitness",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.fitness._proof_1",
+      "kind": "theorem",
+      "axioms": []
+    },
+    {
+      "name": "CognitiveEvolution.Investment.fitness.eq_1",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.fitness_tangent_le",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.fitness_tangent_lt",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.fitness_zero",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.linear_root_nonneg",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.linear_root_stationary",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.log_tangent_le",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.log_tangent_lt",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.optimum",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.optimum.eq_1",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.optimum_correct",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.optimum_strict",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.optimum_unique",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.optimum_zero_budget",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.positiveRoot",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.positiveRoot._proof_2",
+      "kind": "theorem",
+      "axioms": []
+    },
+    {
+      "name": "CognitiveEvolution.Investment.positive_root_denominator_pos",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.positive_root_eq_quadratic_formula",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.positive_root_pos",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.positive_root_product",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.positive_root_stationary",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.slope",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.slope.eq_1",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.slope_antitone",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.stationary_is_global_max",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.stationary_is_strict_global_max",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.stationary_of_product",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.zero_budget_forces_zero",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.zero_is_global_max",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Investment.zero_is_strict_global_max",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.add_allocation",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.add_system_count",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.aggregate_le_capacity",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.aggregate_nonneg",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.allocation_absorption",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.allocation_rate_rescaling",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.duplicate_allocation_identity",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.duplicate_allocation_le",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.duplicate_allocation_lt",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.efficiency_nonneg",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.le_available_attempts",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.le_capacity",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.mono_accuracy",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.mono_allocation",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.mono_attempt_rate",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.mono_availability",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.mono_system_count",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.nonidentifiable_allocation_rate",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.observedRate",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.observedRate._cstage1",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.observedRate._cstage2",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.rate",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.rate._cstage1",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.rate._cstage2",
+      "kind": "definition",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.rate.eq_1",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.rate_nonneg",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.rate_pos",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.rate_zero_accuracy",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.rate_zero_allocation",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.rate_zero_availability",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.rescaling_preserves_ranges",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.same_block_accounting_identity",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.scale_accuracy",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.scale_availability",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "CognitiveEvolution.Throughput.shared_allocation_budget",
+      "kind": "theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  ],
+  "audited_declaration_count": 143,
+  "axiom_audit_passed": true,
+  "audit_source_sha256": "d18ac73161400f96a659a7783351c336f7cdf0b80facca3d47e875b42f508a35"
+}

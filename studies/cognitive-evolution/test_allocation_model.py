@@ -2,6 +2,7 @@
 
 import math
 import unittest
+from decimal import Decimal, localcontext
 
 from allocation_model import allocate, rows, success_throughput
 
@@ -90,6 +91,28 @@ class AllocationTests(unittest.TestCase):
             scaled = allocate((2 * scale, scale), (1, 1), (0.3 * scale, 0.8 * scale), 1, 1)
             for left, right in zip(reference.q, scaled.q):
                 self.assertAlmostEqual(left, right, places=12)
+
+    def test_wide_exponent_range_does_not_stop_before_budget_is_used(self):
+        utility = 1e100
+        penalty = math.nextafter(utility, 0.0)
+        result = allocate((utility, 1), (1, 1), (penalty, 0), 1, 1)
+        # The expensive first task has a tiny unconstrained optimum, so
+        # the second task should receive almost all of the available time.
+        self.assertGreater(result.q[1], 1 - 1e-12)
+        self.assertLessEqual(math.fsum(result.q), 1)
+        self.assertLess(result.unused_budget, 1e-12)
+        self.assertAlmostEqual(result.multiplier, 0.5, places=12)
+
+    def test_near_linear_objective_matches_independent_decimal_evaluation(self):
+        utility = 1e100
+        penalty = math.nextafter(utility, 0.0)
+        result = allocate((utility, 1), (1, 1), (penalty, 0), 1, 1)
+        with localcontext() as ctx:
+            ctx.prec = 100
+            q0, q1 = map(Decimal.from_float, result.q)
+            u, c = map(Decimal.from_float, (utility, penalty))
+            expected = float(u * (1 + q0).ln() - c * q0 + (1 + q1).ln())
+        self.assertAlmostEqual(result.objective / expected, 1, delta=1e-12)
 
     def test_throughput_units_and_availability(self):
         self.assertAlmostEqual(success_throughput(2, 0.5, 0.25, 4, 0.8), 0.8)

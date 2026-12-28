@@ -200,7 +200,7 @@ theorem logisticRate_pos {r N K : ℝ}
     0 < logisticRate r N K := by
   unfold logisticRate
   have h : N / K < 1 := (div_lt_one hK).mpr hNK
-  positivity
+  exact mul_pos (mul_pos hr hN) (sub_pos.mpr h)
 
 theorem logisticRate_neg {r N K : ℝ}
     (hr : 0 < r) (hN : 0 < N) (hK : 0 < K) (hNK : K < N) :
@@ -227,6 +227,7 @@ theorem carnot_cancellation {kB Tc Tr : ℝ} (hTc : Tc ≠ 0) :
     landauerEnergy kB Tc * (Tr / Tc) = kB * Tr * Real.log 2 := by
   unfold landauerEnergy
   field_simp
+  ring
 
 /-! ## Operations per radiator area ∝ T³ -/
 
@@ -234,10 +235,11 @@ theorem carnot_cancellation {kB Tc Tr : ℝ} (hTc : Tc ≠ 0) :
 `σ T⁴` divided by Landauer energy `k_B T ln 2` equals
 `(σ / (k_B ln 2)) · T³`. -/
 theorem opsPerArea_eq {σ kB T : ℝ} (hk : kB ≠ 0) (hT : T ≠ 0)
-    (hlog : Real.log 2 ≠ 0) :
+    (_hlog : Real.log 2 ≠ 0) :
     (σ * T ^ 4) / landauerEnergy kB T = (σ / (kB * Real.log 2)) * T ^ 3 := by
   unfold landauerEnergy
   field_simp
+  ring
 
 /-- Hence operations per unit area are monotone in radiator temperature. -/
 theorem opsPerArea_mono_temp {σ kB T₁ T₂ : ℝ}

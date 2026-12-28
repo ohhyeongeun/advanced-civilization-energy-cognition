@@ -48,5 +48,5 @@
 
 ## 후속 연구 (2026-12-28)
 
-- [에너지 제약, 단기 상태 및 사회적 평가를 구분한 인지 진화 모형](studies/cognitive-evolution/PAPER.md) — v0.2.0: 기존 13개 문헌 실존 감사, 공개 뇌 대사 표의 계산 재현, 155명 급성 스트레스 요약자료의 독립 재분석, 과제 배분 모형과 AI 정서·인간성 판단의 구분. [PDF](studies/cognitive-evolution/PAPER.pdf) · [재현 코드 및 실행 안내](studies/cognitive-evolution/README.md) · [실제 검증 범위](studies/cognitive-evolution/IMPLEMENTATION.md). 동료심사 전 작업 원고.
+- [에너지 제약, 단기 상태 및 사회적 평가를 구분한 인지 진화 모형](studies/cognitive-evolution/PAPER.md) — v0.3.0: 기존 13개 문헌 감사와 공개 자료 재분석, Lean 정리 97개 및 공리 의존성 감사, 독립 최적화 비교와 실제 CPU 시연, 인지·AI 정서·인간성 판단의 검증 범위 구분. [PDF](studies/cognitive-evolution/PAPER.pdf) · [재현 코드 및 실행 안내](studies/cognitive-evolution/README.md) · [실제 검증 범위](studies/cognitive-evolution/IMPLEMENTATION.md). 동료심사 전 작업 원고.
 
