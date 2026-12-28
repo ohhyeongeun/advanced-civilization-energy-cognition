@@ -1,0 +1,17 @@
+evidence_type,scenario,task,weight,benefit,cost,cost_weight,assignment_budget,n_systems,availability,active_trials_per_second,success_probability,allocation,successful_tasks_per_observation_second,total_assigned_fraction,unused_assignment_budget,unassigned_available_fraction,budget_multiplier,total_objective_arbitrary_units
+synthetic_assumptions_not_empirical,equal_priority,threat,1,1,1,0,1,1,1,4,0.9,0.5,1.8,1,3.33066907387547e-16,3.33066907387547e-16,0.666666666666667,0.810930216216329
+synthetic_assumptions_not_empirical,equal_priority,abstract,1,1,1,0,1,1,1,2,0.8,0.5,0.8,1,3.33066907387547e-16,3.33066907387547e-16,0.666666666666667,0.810930216216329
+synthetic_assumptions_not_empirical,threat_weight_tripled,threat,3,1,1,0,1,1,1,4,0.9,1,3.6,1,0,0,1.5,2.07944154167984
+synthetic_assumptions_not_empirical,threat_weight_tripled,abstract,1,1,1,0,1,1,1,2,0.8,0,0,1,0,0,1.5,2.07944154167984
+synthetic_assumptions_not_empirical,abstract_weight_tripled,threat,1,1,1,0,1,1,1,4,0.9,0,0,1,0,0,1.5,2.07944154167984
+synthetic_assumptions_not_empirical,abstract_weight_tripled,abstract,3,1,1,0,1,1,1,2,0.8,1,1.6,1,0,0,1.5,2.07944154167984
+synthetic_assumptions_not_empirical,cost_leaves_time_unused,threat,1,1,0.8,1,1,1,1,4,0.9,0.25,0.9,0.5,0.5,0.5,0,0.0462871026284195
+synthetic_assumptions_not_empirical,cost_leaves_time_unused,abstract,1,1,0.8,1,1,1,1,2,0.8,0.25,0.4,0.5,0.5,0.5,0,0.0462871026284195
+synthetic_assumptions_not_empirical,cost_exceeds_initial_benefit,threat,1,1,2,1,1,1,1,4,0.9,0,0,0,1,1,0,0
+synthetic_assumptions_not_empirical,cost_exceeds_initial_benefit,abstract,1,1,2,1,1,1,1,2,0.8,0,0,0,1,1,0,0
+synthetic_assumptions_not_empirical,smaller_assignment_budget,threat,1,1,1,0,0.4,1,1,4,0.9,0.2,0.72,0.4,1.11022302462516e-16,0.6,0.833333333333333,0.364643113587909
+synthetic_assumptions_not_empirical,smaller_assignment_budget,abstract,1,1,1,0,0.4,1,1,2,0.8,0.2,0.32,0.4,1.11022302462516e-16,0.6,0.833333333333333,0.364643113587909
+synthetic_assumptions_not_empirical,zero_assignment_budget,threat,1,1,1,0,0,1,1,4,0.9,0,0,0,0,1,1,0
+synthetic_assumptions_not_empirical,zero_assignment_budget,abstract,1,1,1,0,0,1,1,2,0.8,0,0,0,0,1,1,0
+synthetic_assumptions_not_empirical,half_time_available,threat,1,1,1,0,1,1,0.5,4,0.9,0.5,0.9,1,3.33066907387547e-16,3.33066907387547e-16,0.666666666666667,0.810930216216329
+synthetic_assumptions_not_empirical,half_time_available,abstract,1,1,1,0,1,1,0.5,2,0.8,0.5,0.4,1,3.33066907387547e-16,3.33066907387547e-16,0.666666666666667,0.810930216216329

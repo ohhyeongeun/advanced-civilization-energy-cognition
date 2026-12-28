@@ -6,3 +6,8 @@
 !.env.example
 __pycache__/
 .DS_Store
+
+# Downloaded third-party research data and transient document build files.
+studies/cognitive-evolution/data/raw/
+studies/cognitive-evolution/.build/
+

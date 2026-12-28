@@ -1,0 +1,669 @@
+{
+  "audit_version": "0.2.0",
+  "checked_on": "2026-12-28",
+  "timezone": "Asia/Seoul",
+  "scope": "19 Crossref journal-article records and 2 official arXiv preprint records; 20 manuscript references plus one conceptual-report reference",
+  "interpretation": "Bibliographic existence is separate from data access, independent replication, and peer review. No record is a claim of complete raw-data verification.",
+  "records": [
+    {
+      "doi": "10.1126/science.1098410",
+      "url": "https://doi.org/10.1126/science.1098410",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1126/science.1098410",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "The Mentality of Crows: Convergent Evolution of Intelligence in Corvids and Apes",
+      "publication_year": 2004,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2004,
+              12,
+              10
+            ]
+          ]
+        }
+      },
+      "container_title": "Science",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 1
+    },
+    {
+      "doi": "10.1073/pnas.1517131113",
+      "url": "https://doi.org/10.1073/pnas.1517131113",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1073/pnas.1517131113",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "Birds have primate-like numbers of neurons in the forebrain",
+      "publication_year": 2016,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2016,
+              6,
+              13
+            ]
+          ]
+        }
+      },
+      "container_title": "Proceedings of the National Academy of Sciences",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 2
+    },
+    {
+      "doi": "10.1073/pnas.101086398",
+      "url": "https://doi.org/10.1073/pnas.101086398",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1073/pnas.101086398",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "Mirror self-recognition in the bottlenose dolphin: A case of cognitive convergence",
+      "publication_year": 2001,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2001,
+              5
+            ]
+          ]
+        }
+      },
+      "container_title": "Proceedings of the National Academy of Sciences",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 3
+    },
+    {
+      "doi": "10.1073/pnas.0608062103",
+      "url": "https://doi.org/10.1073/pnas.0608062103",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1073/pnas.0608062103",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "Self-recognition in an Asian elephant",
+      "publication_year": 2006,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2006,
+              11,
+              7
+            ]
+          ]
+        }
+      },
+      "container_title": "Proceedings of the National Academy of Sciences",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 4
+    },
+    {
+      "doi": "10.1016/j.anbehav.2015.08.021",
+      "url": "https://doi.org/10.1016/j.anbehav.2015.08.021",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1016/j.anbehav.2015.08.021",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "Wild American crows gather around their dead to learn about danger",
+      "publication_year": 2015,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2015,
+              11
+            ]
+          ]
+        }
+      },
+      "container_title": "Animal Behaviour",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 5
+    },
+    {
+      "doi": "10.1371/journal.pone.0017514",
+      "url": "https://doi.org/10.1371/journal.pone.0017514",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1371/journal.pone.0017514",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "Scaling of Brain Metabolism with a Fixed Energy Budget per Neuron: Implications for Neuronal Activity, Plasticity and Evolution",
+      "publication_year": 2011,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2011,
+              3,
+              1
+            ]
+          ]
+        }
+      },
+      "container_title": "PLoS ONE",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 6
+    },
+    {
+      "doi": "10.1073/pnas.1201895109",
+      "url": "https://doi.org/10.1073/pnas.1201895109",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1073/pnas.1201895109",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "The remarkable, yet not extraordinary, human brain as a scaled-up primate brain and its associated cost",
+      "publication_year": 2012,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2012,
+              6,
+              22
+            ]
+          ]
+        }
+      },
+      "container_title": "Proceedings of the National Academy of Sciences",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 7
+    },
+    {
+      "doi": "10.1016/j.jhevol.2009.04.009",
+      "url": "https://doi.org/10.1016/j.jhevol.2009.04.009",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1016/j.jhevol.2009.04.009",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "The Expensive Brain: A framework for explaining evolutionary changes in brain size",
+      "publication_year": 2009,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2009,
+              10
+            ]
+          ]
+        }
+      },
+      "container_title": "Journal of Human Evolution",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 8
+    },
+    {
+      "doi": "10.1038/nature10629",
+      "url": "https://doi.org/10.1038/nature10629",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038/nature10629",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "Energetics and the evolution of human brain size",
+      "publication_year": 2011,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2011,
+              11,
+              9
+            ]
+          ]
+        }
+      },
+      "container_title": "Nature",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 9
+    },
+    {
+      "doi": "10.1098/rspb.2018.0712",
+      "url": "https://doi.org/10.1098/rspb.2018.0712",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1098/rspb.2018.0712",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "What is cumulative cultural evolution?",
+      "publication_year": 2018,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2018,
+              6,
+              13
+            ]
+          ]
+        }
+      },
+      "container_title": "Proceedings of the Royal Society B: Biological Sciences",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 10
+    },
+    {
+      "doi": "10.1126/science.abd0380",
+      "url": "https://doi.org/10.1126/science.abd0380",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1126/science.abd0380",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "A brain-computer interface that evokes tactile sensations improves robotic arm control",
+      "publication_year": 2021,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              5,
+              21
+            ]
+          ]
+        }
+      },
+      "container_title": "Science",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 11
+    },
+    {
+      "doi": "10.1038/s41586-023-06377-x",
+      "url": "https://doi.org/10.1038/s41586-023-06377-x",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038/s41586-023-06377-x",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "A high-performance speech neuroprosthesis",
+      "publication_year": 2023,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              8,
+              23
+            ]
+          ]
+        }
+      },
+      "container_title": "Nature",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 12
+    },
+    {
+      "doi": "10.1186/s40504-017-0050-1",
+      "url": "https://doi.org/10.1186/s40504-017-0050-1",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1186/s40504-017-0050-1",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "Towards new human rights in the age of neuroscience and neurotechnology",
+      "publication_year": 2017,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2017,
+              4,
+              26
+            ]
+          ]
+        }
+      },
+      "container_title": "Life Sciences, Society and Policy",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Selected fields retained from an earlier successful API response in this same audit session; no redundant request.",
+      "update_to": null,
+      "manuscript_reference": 13
+    },
+    {
+      "doi": "10.1016/j.psyneuen.2023.106942",
+      "url": "https://doi.org/10.1016/j.psyneuen.2023.106942",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1016/j.psyneuen.2023.106942",
+      "checked_on": "2026-12-28",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "Acute stress influences the emotional foundations of executive control: Distinct effects on control-related affective and cognitive processes",
+      "publication_year": 2024,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        }
+      },
+      "container_title": "Psychoneuroendocrinology",
+      "resource_type": "journal-article",
+      "update_to": null,
+      "manuscript_reference": 14
+    },
+    {
+      "doi": "10.1525/collabra.147236",
+      "url": "https://doi.org/10.1525/collabra.147236",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1525/collabra.147236",
+      "checked_on": "2026-12-28",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "The Impact of Financial Resources on Cognitive Performance: A Systematic Review and Meta-Analysis",
+      "publication_year": 2025,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              10
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              10
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        }
+      },
+      "container_title": "Collabra: Psychology",
+      "resource_type": "journal-article",
+      "update_to": null,
+      "manuscript_reference": 15
+    },
+    {
+      "doi": "10.1126/science.1209603",
+      "url": "https://doi.org/10.1126/science.1209603",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1126/science.1209603",
+      "checked_on": "2026-12-28",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "Stress-Related Noradrenergic Activity Prompts Large-Scale Neural Network Reconfiguration",
+      "publication_year": 2011,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2011,
+              11,
+              25
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2011,
+              11,
+              25
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2011,
+              11,
+              25
+            ]
+          ]
+        }
+      },
+      "container_title": "Science",
+      "resource_type": "journal-article",
+      "update_to": null,
+      "manuscript_reference": null,
+      "used_in": "reports/conceptual-extension.md"
+    },
+    {
+      "doi": "10.1038/srep10964",
+      "url": "https://doi.org/10.1038/srep10964",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038/srep10964",
+      "checked_on": "2026-12-28",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "Default and Executive Network Coupling Supports Creative Idea Production",
+      "publication_year": 2015,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2015,
+              6,
+              17
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2015,
+              6,
+              17
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2015,
+              6,
+              17
+            ]
+          ]
+        }
+      },
+      "container_title": "Scientific Reports",
+      "resource_type": "journal-article",
+      "update_to": null,
+      "manuscript_reference": 16
+    },
+    {
+      "doi": "10.1126/science.1134475",
+      "url": "https://doi.org/10.1126/science.1134475",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1126/science.1134475",
+      "checked_on": "2026-12-28",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "Dimensions of Mind Perception",
+      "publication_year": 2007,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2007,
+              2,
+              2
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2007,
+              2,
+              2
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2007,
+              2,
+              2
+            ]
+          ]
+        }
+      },
+      "container_title": "Science",
+      "resource_type": "journal-article",
+      "update_to": null,
+      "manuscript_reference": 17
+    },
+    {
+      "doi": "10.48550/arXiv.2604.07729",
+      "arxiv_id": "2604.07729v1",
+      "url": "https://arxiv.org/abs/2604.07729",
+      "registry": "arXiv; DOI issued via DataCite",
+      "metadata_url": "https://arxiv.org/abs/2604.07729",
+      "http_status": null,
+      "status": "official_arxiv_record_verified",
+      "title": "Emotion Concepts and their Function in a Large Language Model",
+      "publication_year": 2026,
+      "publication_dates": {
+        "arxiv_submitted": {
+          "date-parts": [
+            [
+              2026,
+              4,
+              9
+            ]
+          ]
+        }
+      },
+      "container_title": "arXiv",
+      "resource_type": "preprint",
+      "peer_review_status": "not verified",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Official arXiv abstract and submission-history page read through web tool. The page explicitly identifies DataCite DOI issuance. HTTP status was not exposed by that tool; no Crossref request was used.",
+      "manuscript_reference": 18
+    },
+    {
+      "doi": "10.48550/arXiv.2601.01828",
+      "arxiv_id": "2601.01828v1",
+      "url": "https://arxiv.org/abs/2601.01828",
+      "registry": "arXiv; DOI issued via DataCite",
+      "metadata_url": "https://arxiv.org/abs/2601.01828",
+      "http_status": null,
+      "status": "official_arxiv_record_verified",
+      "title": "Emergent Introspective Awareness in Large Language Models",
+      "publication_year": 2026,
+      "publication_dates": {
+        "arxiv_submitted": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              5
+            ]
+          ]
+        }
+      },
+      "container_title": "arXiv",
+      "resource_type": "preprint",
+      "peer_review_status": "not verified",
+      "checked_on": "2026-12-28",
+      "retrieval_note": "Official arXiv abstract and submission-history page read through web tool. The page explicitly identifies DataCite DOI issuance. HTTP status was not exposed by that tool; no Crossref request was used.",
+      "manuscript_reference": 19
+    },
+    {
+      "doi": "10.1016/j.psyneuen.2019.06.001",
+      "url": "https://doi.org/10.1016/j.psyneuen.2019.06.001",
+      "registry": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1016/j.psyneuen.2019.06.001",
+      "http_status": 200,
+      "status": "metadata_verified",
+      "title": "Mild acute stress improves response speed without impairing accuracy or interference control in two selective attention tasks: Implications for theories of stress and cognition",
+      "publication_year": 2019,
+      "publication_dates": {
+        "published": {
+          "date-parts": [
+            [
+              2019,
+              10
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2019,
+              10
+            ]
+          ]
+        }
+      },
+      "container_title": "Psychoneuroendocrinology",
+      "resource_type": "journal-article",
+      "checked_on": "2026-12-28",
+      "update_to": null,
+      "manuscript_reference": 20
+    }
+  ]
+}

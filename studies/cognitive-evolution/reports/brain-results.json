@@ -1,0 +1,84 @@
+{
+  "analysis_version": "0.2.0",
+  "analysis_date_kst": "2026-12-28",
+  "source_doi": "10.1371/journal.pone.0017514",
+  "source_table": 1,
+  "source_sha256": "5bf59e15d6cb7a0a296fefa6e02572413186cc5c0677eb3505fa16bac4d8b9e1",
+  "extracted_rows": 16,
+  "processed_csv_sha256": "e94474ede9b0a592f4f8a8c44ba13bd8ea13133af183fd3414b13d2ed1cce8d5",
+  "unit_of_analysis": "published species aggregate; not individual animals or humans",
+  "glucose_unit": "micromole per minute",
+  "mass_unit": "gram",
+  "neuron_count_unit": "neurons",
+  "models": {
+    "mass": {
+      "n_species": 6,
+      "log_base": 10,
+      "slope": 0.8728465542575747,
+      "intercept": -0.12387503547375833,
+      "slope_se": 0.015288444852737991,
+      "slope_95ci_t": [
+        0.830399026380104,
+        0.9152940821350455
+      ],
+      "r_squared_log_scale": 0.9987743169621607,
+      "p_slope_zero_illustrative_iid": 5.63592417572238e-07,
+      "loocv_log10_rmse": 0.052263974643474126,
+      "leave_one_species_out_slopes": {
+        "mouse": 0.8820181152952975,
+        "rat": 0.8709554321763644,
+        "squirrel": 0.8725775628272469,
+        "monkey": 0.8792938055103363,
+        "baboon": 0.8672980032708628,
+        "human": 0.8637671536918258
+      },
+      "ci_assumptions": "OLS t interval, independent homoskedastic species residuals; no phylogenetic correction"
+    },
+    "neurons": {
+      "n_species": 6,
+      "log_base": 10,
+      "slope": 0.9882875282900648,
+      "intercept": -8.13169400158242,
+      "slope_se": 0.0230437734243044,
+      "slope_95ci_t": [
+        0.9243077563608679,
+        1.0522673002192617
+      ],
+      "r_squared_log_scale": 0.9978300130743689,
+      "p_slope_zero_illustrative_iid": 1.767095048879047e-06,
+      "loocv_log10_rmse": 0.07104126619831892,
+      "leave_one_species_out_slopes": {
+        "mouse": 0.9663238765091186,
+        "rat": 0.991415581244468,
+        "squirrel": 0.9971374672321374,
+        "monkey": 0.9942174817850346,
+        "baboon": 0.9842152837811516,
+        "human": 0.9910575974717966
+      },
+      "ci_assumptions": "OLS t interval, independent homoskedastic species residuals; no phylogenetic correction"
+    }
+  },
+  "original_reported_slopes": {
+    "mass": 0.873,
+    "neurons": 0.988
+  },
+  "absolute_slope_difference_from_published": {
+    "mass": 0.0001534457424252622,
+    "neurons": 0.0002875282900648424
+  },
+  "per_neuron_glucose_umol_min": {
+    "mean": 5.791950032969018e-09,
+    "sd_across_six_species": 7.650143352623924e-10,
+    "minimum": 4.928526645768025e-09,
+    "maximum": 7.046397426128186e-09,
+    "max_min_ratio": 1.4297168165213658
+  },
+  "limitations": [
+    "Six species only; no phylogenetic correction, sampling-error propagation or independent validation.",
+    "Total glucose is constructed from published mass-specific metabolic rates and structure masses.",
+    "Different source measurements were combined at species level, not paired in the same individual.",
+    "Published rounded Table 1 values may not recover original unrounded estimates or interval method exactly.",
+    "A slope compatible with one is not proof of a universal constant energy cost per neuron.",
+    "No intelligence, subjective experience, acute stress or abstraction variable is measured here."
+  ]
+}

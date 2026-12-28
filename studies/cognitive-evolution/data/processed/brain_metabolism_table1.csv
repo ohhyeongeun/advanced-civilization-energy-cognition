@@ -1,0 +1,17 @@
+structure,species,mass_g,glucose_umol_g_min,total_glucose_umol_min,neurons,published_glucose_umol_neuron_min,source_doi,source_table
+whole_brain,mouse,0.416,0.89,0.37,70890000.0,5.2e-09,10.1371/journal.pone.0017514,1
+whole_brain,rat,1.802,0.68,1.225,200130000.0,6.1e-09,10.1371/journal.pone.0017514,1
+whole_brain,squirrel,5.548,0.6,3.329,472440000.0,7.05e-09,10.1371/journal.pone.0017514,1
+whole_brain,monkey,87.346,0.36,31.444,6380000000.0,4.93e-09,10.1371/journal.pone.0017514,1
+whole_brain,baboon,148.8,0.44,65.472,10910000000.0,6e-09,10.1371/journal.pone.0017514,1
+whole_brain,human,1508.91,0.31,467.762,86060000000.0,5.44e-09,10.1371/journal.pone.0017514,1
+cerebral_cortex,mouse,0.173,1.1,0.19,13690000.0,1.39e-08,10.1371/journal.pone.0017514,1
+cerebral_cortex,rat,0.769,0.95,0.73,31020000.0,2.35e-08,10.1371/journal.pone.0017514,1
+cerebral_cortex,monkey,42.86,0.46,19.716,1590000000.0,1.24e-08,10.1371/journal.pone.0017514,1
+cerebral_cortex,baboon,72.668,0.46,33.427,2840000000.0,1.18e-08,10.1371/journal.pone.0017514,1
+cerebral_cortex,human,632.52,0.34,215.057,16340000000.0,1.32e-08,10.1371/journal.pone.0017514,1
+cerebellum,mouse,0.056,0.98,0.055,42220000.0,1.3e-09,10.1371/journal.pone.0017514,1
+cerebellum,rat,0.272,0.62,0.169,137170000.0,1.23e-09,10.1371/journal.pone.0017514,1
+cerebellum,monkey,7.694,0.37,2.847,4550000000.0,6.2e-10,10.1371/journal.pone.0017514,1
+cerebellum,baboon,13.745,0.32,4.398,7790000000.0,5.6e-10,10.1371/journal.pone.0017514,1
+cerebellum,human,154.02,0.29,44.666,69030000000.0,6.5e-10,10.1371/journal.pone.0017514,1

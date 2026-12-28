@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "verified_on_kst": "2026-12-28",
+  "sources": [
+    {
+      "id": "brain",
+      "filename": "herculano_houzel_2011.xml",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0017514&type=manuscript",
+      "landing_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0017514",
+      "article_doi": "10.1371/journal.pone.0017514",
+      "bytes": 157272,
+      "sha256": "5bf59e15d6cb7a0a296fefa6e02572413186cc5c0677eb3505fa16bac4d8b9e1",
+      "source_kind": "publisher JATS XML; Table 1 contains published species aggregates",
+      "license": "Creative Commons Attribution as stated in article; version not specified in downloaded XML",
+      "public_redistribution_in_this_repository": "Attributed numeric Table 1 extraction only; full XML kept in ignored local cache"
+    },
+    {
+      "id": "stress",
+      "filename": "stressAffectAndECData.csv",
+      "url": "https://osf.io/download/zxtev/",
+      "landing_url": "https://osf.io/pfa7v/",
+      "article_doi": "10.1016/j.psyneuen.2023.106942",
+      "osf_file_version": 1,
+      "bytes": 26920,
+      "sha256": "4e7cc409136616628dcf80635a9cdc05e292a1c698ac4c84610fb9b551fde67c",
+      "source_kind": "author-provided participant-level summary CSV, not trial-level events",
+      "license": "No license returned by OSF node metadata at verification; public access does not assign Apache-2.0",
+      "public_redistribution_in_this_repository": "No; download on demand, publish aggregate analyses only"
+    },
+    {
+      "id": "stress",
+      "filename": "stressAffectAndECSyntax.R",
+      "url": "https://osf.io/download/rjybn/",
+      "landing_url": "https://osf.io/pfa7v/",
+      "article_doi": "10.1016/j.psyneuen.2023.106942",
+      "osf_file_version": 1,
+      "bytes": 43423,
+      "sha256": "a2a5540362a97237b660d60e7ffaea7161d4de017f9cc439ed7a83d0c50b1a85",
+      "source_kind": "original author R analysis script; inspected but not executed in this environment",
+      "license": "No license returned by OSF node metadata at verification",
+      "public_redistribution_in_this_repository": "No; retained only in ignored local cache"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "source_audit_date": "2026-12-28",
+  "python": "3.12.16",
+  "fetch_requested": true,
+  "brain_table_reextracted": true,
+  "stress_reanalysis_executed": true,
+  "study_tests": {
+    "tests_run": 31,
+    "skipped": 0,
+    "skip_reasons": [],
+    "failures": 0,
+    "errors": 0,
+    "successful": true
+  },
+  "parent_tests": {
+    "tests_run": 4,
+    "skipped": 0,
+    "skip_reasons": [],
+    "failures": 0,
+    "errors": 0,
+    "successful": true
+  },
+  "total_tests_run": 35,
+  "total_skipped": 0,
+  "all_tests_successful": true,
+  "outputs_sha256": {
+    "results.csv": "9220b2dbdaaad852324b5335678753b6688b95bf8c315ab28451f603038af48e",
+    "simulation_results.csv": "9854df268ada9cd643c3ee690bf64d48518539edf6d4a54c81055b44fcaa4910",
+    "data/processed/brain_metabolism_table1.csv": "e94474ede9b0a592f4f8a8c44ba13bd8ea13133af183fd3414b13d2ed1cce8d5",
+    "reports/brain-results.json": "226e489fcf2d60976f9e5ffd4496b6f9407f0891d2e3cf592f91163c8f9bae37",
+    "figures/brain-scaling.png": "420a551bee4e529d1be16f274db8da8b20aefc9b5f7aa4b7cf4e23d92099eea4",
+    "reports/stress-results.json": "dc972ff2db33cc3b794a1d889b939440e3df560b433daa93c8f6f2491cfdd6b0",
+    "reports/stress-provenance.json": "3b78560be8f3b1dcfc4d0fd54c1219b43bd2870017e5d469911a4e75f8e1e58b",
+    "reports/stress-reanalysis.md": "4efd4fc7a39a9d7ee89e262bb296be5772a95957cb8ff4b3d8698309a179eb56",
+    "figures/stress-effects.png": "d21178276fdc7067d94a6fa0deade919d5d94acdce2bf91cd62a221f23414d8e"
+  },
+  "scope": "Executed numerical checks and secondary-data analyses; not independent experimental replication or peer review"
+}

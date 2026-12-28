@@ -1,0 +1,34 @@
+{
+  "audit_date": "2026-12-28",
+  "study_doi": "10.1016/j.psyneuen.2023.106942",
+  "osf_node": "pfa7v",
+  "node_metadata_url": "https://api.osf.io/v2/nodes/pfa7v/",
+  "file_version": 1,
+  "node_public": true,
+  "node_license": null,
+  "redistribution_decision": "do_not_commit_author_files; provide verified fetch URLs and aggregate derivatives",
+  "files": [
+    {
+      "filename": "stressAffectAndECData.csv",
+      "url": "https://osf.io/download/zxtev/",
+      "metadata_url": "https://api.osf.io/v2/files/64ce7c72c7ab29320ad4df9f/",
+      "size_bytes": 26920,
+      "sha256": "4e7cc409136616628dcf80635a9cdc05e292a1c698ac4c84610fb9b551fde67c",
+      "verified_size_bytes": 26920,
+      "verified_sha256": "4e7cc409136616628dcf80635a9cdc05e292a1c698ac4c84610fb9b551fde67c",
+      "verified": true
+    },
+    {
+      "filename": "stressAffectAndECSyntax.R",
+      "url": "https://osf.io/download/rjybn/",
+      "metadata_url": "https://api.osf.io/v2/files/64ce7c699cbf0343b91e4710/",
+      "size_bytes": 43423,
+      "sha256": "a2a5540362a97237b660d60e7ffaea7161d4de017f9cc439ed7a83d0c50b1a85",
+      "verified_size_bytes": 43423,
+      "verified_sha256": "a2a5540362a97237b660d60e7ffaea7161d4de017f9cc439ed7a83d0c50b1a85",
+      "verified": true
+    }
+  ],
+  "data_status": "downloaded_and_integrity_verified; participant-level summary data only",
+  "reanalysis_status": "independent_frequentist_reanalysis_not_original_Bayesian_reproduction"
+}
